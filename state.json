@@ -2,7 +2,7 @@
  "atms": {
   "17": {
    "name": "M1, Aleja Pokoju 67, 31-580 Kraków",
-   "pln": 17050.0
+   "pln": 3050.0
   },
   "319671": {
    "name": "Grzegórzecka 7, 31-531 Kraków",
@@ -10,23 +10,23 @@
   },
   "319733": {
    "name": "Osiedle Ogrodowe 11, 31-916 Kraków",
-   "pln": 22950.0
+   "pln": 20050.0
   },
   "319782": {
    "name": "Najświętszej Marii Panny 15, 33-100 Tarnów",
-   "pln": 4600.0
+   "pln": 1700.0
   },
   "319864": {
    "name": "Aleja Juliusza Słowackiego 13, 30-037 Kraków",
-   "pln": 35440.0
+   "pln": 7820.0
   },
   "319867": {
    "name": "Studencka 10, 31-116 Kraków",
-   "pln": 6400.0
+   "pln": 2500.0
   },
   "320062": {
    "name": "Bronowicka 39, 33-332 Kraków",
-   "pln": 1650.0
+   "pln": 950.0
   }
  },
  "errors": 0
