@@ -366,6 +366,13 @@ def _official_product(browser, dates, pid, name, kind, slug, fallback_price):
                                          note="dzień oznaczony jako dostępny – godzin nie udało się odczytać"))
                 continue
             times = parse_clorian_events(body, d)
+            if not times:
+                try:
+                    ev = json.loads(body)
+                    print(f"  oficjalny {pid} {d}: {len(ev)} terminów, brak miejsc dla {PEOPLE} os.; przykład: "
+                          + json.dumps(ev[:2], ensure_ascii=False)[:600])
+                except Exception:
+                    print(f"  oficjalny {pid} {d}: nieczytelna odpowiedź: {body[:300]}")
             if times:
                 offers.append(make_offer("Oficjalna strona", name, kind, d, price, url, times))
     finally:
