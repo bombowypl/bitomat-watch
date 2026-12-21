@@ -5,6 +5,59 @@
   "Oficjalna strona": 0,
   "Tiqets": 0
  },
- "offers": {},
+ "offers": {
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English & Spanish Bilingual Guided Tour / English Guided Tour / French Guided Tour / Small-Group English Guided Tour / Small-Group French Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-03": {
+   "price": 79.0,
+   "times": 0
+  },
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English & Spanish Bilingual Guided Tour / English Guided Tour / Small-Group English Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-02": {
+   "price": 92.65,
+   "times": 0
+  },
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English & Spanish Bilingual Guided Tour / English Guided Tour / Small-Group English Guided Tour / Spanish Guided Tour|2026-12-31": {
+   "price": 95.0,
+   "times": 0
+  },
+  "Headout|Sagrada Familia Fast-Track Tickets: Guided Tour|2027-01-02": {
+   "price": 92.65,
+   "times": 0
+  },
+  "Headout|Sagrada Familia Fast-Track Tickets: Guided Tour|2027-01-03": {
+   "price": 80.96,
+   "times": 0
+  },
+  "Tiqets|Sagrada Familia: Family-Friendly Guided Tour|2027-01-03": {
+   "price": 99.0,
+   "times": 1
+  },
+  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014575)|2026-12-31": {
+   "price": 92.0,
+   "times": 1
+  },
+  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014575)|2027-01-02": {
+   "price": 92.0,
+   "times": 1
+  },
+  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014577)|2027-01-02": {
+   "price": 92.0,
+   "times": 1
+  },
+  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014577)|2027-01-03": {
+   "price": 92.0,
+   "times": 2
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-02": {
+   "price": 92.0,
+   "times": 9
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-03": {
+   "price": 80.0,
+   "times": 11
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1119925)|2027-01-03": {
+   "price": 99.0,
+   "times": 6
+  }
+ },
  "started": "2026-12-21T17:54+01:00"
 }
