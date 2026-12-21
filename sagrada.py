@@ -47,6 +47,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 CHAT_IDS = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_IDS", "").split(",") if c.strip()]
 DRY_RUN = os.environ.get("DRY_RUN", "") in ("1", "true")   # test: nic nie wysyła i nie zapisuje stanu
+if DRY_RUN and os.environ.get("TEST_DATES"):                 # test na innych datach (tylko w trybie testowym)
+    DATES = [d.strip() for d in os.environ["TEST_DATES"].split(",") if d.strip()]
 
 OFFICIAL_PRODUCTS = [
     # (productId, nazwa, rodzaj, slug, cena zapasowa)

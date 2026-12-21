@@ -8,6 +8,9 @@ on:
       dry_run:
         description: "Test bez wysyłania (1 = tak)"
         default: "0"
+      test_dates:
+        description: "Tylko w teście: inne daty, np. 2027-01-08"
+        default: ""
 
 permissions:
   contents: write            # zapis sagrada_state.json
@@ -45,6 +48,7 @@ jobs:
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          TEST_DATES: ${{ inputs.test_dates }}
         run: python sagrada.py
 
       - name: Save state
