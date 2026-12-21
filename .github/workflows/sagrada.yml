@@ -1,8 +1,8 @@
 name: Sagrada Familia watch
 
 on:
-  # schedule:
-    # - cron: "*/5 * * * *"   # co 5 minut (GitHub potrafi to opóźnić o kilka minut)
+  schedule:
+    - cron: "*/5 * * * *"   # co 5 minut (GitHub potrafi to opóźnić o kilka minut)
   workflow_dispatch:
     inputs:
       dry_run:
