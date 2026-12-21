@@ -315,55 +315,72 @@ class Page:
 
 # ============================ serwisy ============================
 
-def site_official(browser, dates):
+def _official_product(browser, dates, pid, name, kind, slug, fallback_price):
     offers = []
-    for pid, name, kind, slug, fallback_price in OFFICIAL_PRODUCTS:
-        url = f"https://tickets.sagradafamilia.org/es/1-individual/{pid}-{slug}"
-        p = Page(browser)
-        try:
-            p.goto(url)
-            months = {}
+    url = f"https://tickets.sagradafamilia.org/es/1-individual/{pid}-{slug}"
+    p = Page(browser)
+    try:
+        p.goto(url)
+        # kalendarz doładowuje się chwilę po stronie - czekamy na odpowiedzi z miesiącami
+        months, end = {}, time.time() + 30
+        while time.time() < end:
             for _, body in p.find_all(rf"/product/{pid}/availability\?"):
                 try:
                     months.update(parse_clorian_month(body))
                 except Exception:
                     pass
-            if not months:
-                raise RuntimeError("brak danych kalendarza")
-            price = fallback_price
-            _, info = p.find(rf"/salesGroups/1/product/{pid}/views/")
-            if info:
-                try:
-                    price = float(json.loads(info).get("basePrice") or fallback_price)
-                except Exception:
-                    pass
-            for d in dates:
-                st = months.get(d)
-                print(f"  oficjalny {pid} {d}: {st}")
-                if st != "availability":
-                    continue
-                y, m, dd = d.split("-")
-                cell = p.page.locator(f"div[data-date-id='{dd}/{m}/{y}']")
-                for _ in range(3):
-                    if cell.count() and cell.first.is_visible():
-                        break
-                    nxt = p.page.locator("[aria-label*='next month' i], [aria-label*='siguiente' i], "
-                                         ".DayPickerNavigation_rightButton__horizontalDefault")
-                    if nxt.count():
-                        nxt.last.click(timeout=5000)
-                        p.page.wait_for_timeout(1500)
-                since = len(p.responses)
-                cell.first.click(timeout=8000)
-                _, body = p.wait_for(r"/events/available\?", since, timeout=25)
-                if body is None:
-                    offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
-                                             note="dzień oznaczony jako dostępny – godzin nie udało się odczytać"))
-                    continue
-                times = parse_clorian_events(body, d)
-                if times:
-                    offers.append(make_offer("Oficjalna strona", name, kind, d, price, url, times))
-        finally:
-            p.close()
+            if all(d in months for d in dates):
+                break
+            p.page.wait_for_timeout(1000)
+        if not months:
+            raise RuntimeError(f"brak danych kalendarza ({p.page.url[:80]})")
+        price = fallback_price
+        _, info = p.find(rf"/salesGroups/1/product/{pid}/views/")
+        if info:
+            try:
+                price = float(json.loads(info).get("basePrice") or fallback_price)
+            except Exception:
+                pass
+        for d in dates:
+            st = months.get(d)
+            print(f"  oficjalny {pid} {d}: {st}")
+            if st != "availability":
+                continue
+            y, m, dd = d.split("-")
+            cell = p.page.locator(f"div[data-date-id='{dd}/{m}/{y}']")
+            for _ in range(3):
+                if cell.count() and cell.first.is_visible():
+                    break
+                nxt = p.page.locator("[aria-label*='next month' i], [aria-label*='siguiente' i], "
+                                     ".DayPickerNavigation_rightButton__horizontalDefault")
+                if nxt.count():
+                    nxt.last.click(timeout=5000)
+                    p.page.wait_for_timeout(1500)
+            since = len(p.responses)
+            cell.first.click(timeout=8000)
+            _, body = p.wait_for(r"/events/available\?", since, timeout=25)
+            if body is None:
+                offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
+                                         note="dzień oznaczony jako dostępny – godzin nie udało się odczytać"))
+                continue
+            times = parse_clorian_events(body, d)
+            if times:
+                offers.append(make_offer("Oficjalna strona", name, kind, d, price, url, times))
+    finally:
+        p.close()
+    return offers
+
+
+def site_official(browser, dates):
+    offers, errors = [], []
+    for args in OFFICIAL_PRODUCTS:
+        try:
+            offers += _official_product(browser, dates, *args)
+        except Exception as e:
+            errors.append(f"{args[0]}: {e}")
+            print(f"  oficjalny {args[0]} błąd: {e}")
+    if len(errors) == len(OFFICIAL_PRODUCTS):
+        raise RuntimeError("; ".join(errors))
     return offers
 
 
