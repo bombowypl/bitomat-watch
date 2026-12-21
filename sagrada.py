@@ -35,7 +35,7 @@ from zoneinfo import ZoneInfo
 # ---------------- ustawienia ----------------
 DATES = ["2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03"]
 PEOPLE = 2
-GUIDED_MAX_EUR = 60.0          # próg ceny (za osobę) dla wycieczek z przewodnikiem
+GUIDED_MAX_EUR = 100.0         # próg ceny (za osobę) dla wycieczek z przewodnikiem
 TITLE = "⛪ Sagrada Familia"
 SITE_ALERT_AFTER = 6           # po ilu nieudanych sprawdzeniach z rzędu (~30 min) dać znać o problemie ze stroną
 # --------------------------------------------
