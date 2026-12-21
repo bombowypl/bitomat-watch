@@ -1,0 +1,62 @@
+name: Sagrada Familia watch
+
+on:
+  # schedule:
+    # - cron: "*/5 * * * *"   # co 5 minut (GitHub potrafi to opóźnić o kilka minut)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test bez wysyłania (1 = tak)"
+        default: "0"
+
+permissions:
+  contents: write            # zapis sagrada_state.json
+  actions: write             # samowyłączenie po ostatniej dacie
+
+concurrency:
+  group: sagrada
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache Playwright browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-v1
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Check tickets
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python sagrada.py
+
+      - name: Save state
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain sagrada_state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sagrada_state.json
+            git commit -m "Sagrada: aktualizacja stanu"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -q && git push -q && break
+              sleep 5
+            done
+          fi
