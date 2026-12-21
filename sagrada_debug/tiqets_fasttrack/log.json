@@ -1,0 +1,19 @@
+{
+ "url": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-fast-track-p918256/",
+ "steps": [
+  {
+   "cookies": "button: Reject All"
+  },
+  {
+   "click_2": "button: Select a date"
+  },
+  {
+   "click_3": null
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-fast-track-p918256/",
+ "blocked_hint": false,
+ "title": "Sagrada Familia: Fast Track Ticket | Book Online",
+ "url_after_2": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-fast-track-p918256/"
+}

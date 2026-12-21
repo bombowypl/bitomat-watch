@@ -1,0 +1,158 @@
+{
+ "official": {
+  "status": 200,
+  "final_url": "https://tickets.sagradafamilia.org/",
+  "title": "Entrades Basílica de la Sagrada Família – Venda Oficial Online",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": "button: COMPRAR"
+   },
+   {
+    "click_3": null
+   }
+  ]
+ },
+ "official_info": {
+  "status": 200,
+  "final_url": "https://sagradafamilia.org/es/entrada-sagrada-familia",
+  "title": "Entrada Sagrada Família - Sagrada Familia",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": null
+   }
+  ]
+ },
+ "tiqets_fasttrack": {
+  "status": 200,
+  "final_url": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-fast-track-p918256/",
+  "title": "Sagrada Familia: Fast Track Ticket | Book Online",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": "button: Reject All"
+   },
+   {
+    "click_2": "button: Select a date"
+   },
+   {
+    "click_3": null
+   }
+  ]
+ },
+ "tiqets_list": {
+  "status": 200,
+  "final_url": "https://www.tiqets.com/en/sagrada-familia-tickets-l133161/",
+  "title": "Sagrada Familia, Barcelona | Book Tickets, Tours & More",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": "button: Reject All"
+   },
+   {
+    "click_2": "button: Combo Tickets & Barcelona Passes"
+   },
+   {
+    "click_3": "button: Combo Tickets & Barcelona Passes"
+   }
+  ]
+ },
+ "gyg_list": {
+  "status": 403,
+  "final_url": "https://www.getyourguide.com/sagrada-familia-l2699/?__cf_chl_rt_tk=CuxSeNCeQCdgRFdweC_zlB_RXeuLox1dyAZH27HvF7BDAx2iwjLbXaCP9VnuFBshUfmPF8sc4Qj_VnkAW7bF5Bv-X2Jopq6TAklSsOb8C8d0eduUzaGFW4uim1CVcJXCdhro8C3ymhjAMvhMhRumIcHwzH0fOA",
+  "title": "Just a moment...",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": null
+   }
+  ]
+ },
+ "civitatis": {
+  "status": 200,
+  "final_url": "https://www.civitatis.com/es/barcelona/entradas-sagrada-familia/",
+  "title": "Entradas para la Sagrada Familia con audioguía, Barcelona | Civitatis",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": "button: Rechazar todo"
+   },
+   {
+    "click_2": "button: "
+   },
+   {
+    "click_3": "button: "
+   }
+  ]
+ },
+ "headout_fasttrack": {
+  "status": 200,
+  "final_url": "https://www.headout.com/sagrada-familia-tickets/sagrada-familia-fast-track-tickets-e-11369/",
+  "title": "Sagrada Familia Fast Track Tickets | Skip The Line Access",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": "button: My tickets"
+   },
+   {
+    "click_3": "button: My tickets"
+   }
+  ]
+ },
+ "headout_audio": {
+  "status": 200,
+  "final_url": "https://www.headout.com/sagrada-familia-tickets/sagrada-familia-skip-the-line-tickets-with-audioguide-e-7324/",
+  "title": "Skip the Line Sagrada Familia Tickets | Audio Guide",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": "button: My tickets"
+   },
+   {
+    "click_3": "button: My tickets"
+   }
+  ]
+ },
+ "headout_list": {
+  "status": 200,
+  "final_url": "https://www.headout.com/sagrada-familia-tickets-c-327/",
+  "title": "Fast Track Sagrada Familia Tickets – Priority Access | Headout",
+  "blocked_hint": false,
+  "error": null,
+  "steps": [
+   {
+    "cookies": null
+   },
+   {
+    "click_2": "button: Book now, pay later"
+   },
+   {
+    "click_3": "button: Book now, pay later\nBook now, pay later\n\nBook now without paying anything upfron"
+   }
+  ]
+ }
+}

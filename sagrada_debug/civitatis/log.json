@@ -1,0 +1,23 @@
+{
+ "url": "https://www.civitatis.com/es/barcelona/entradas-sagrada-familia/",
+ "steps": [
+  {
+   "cookies": "button: Rechazar todo"
+  },
+  {
+   "click_2": "button: "
+  },
+  {
+   "click_3": "button: "
+  }
+ ],
+ "status": 200,
+ "final_url": "https://www.civitatis.com/es/barcelona/entradas-sagrada-familia/",
+ "blocked_hint": false,
+ "title": "Entradas para la Sagrada Familia con audioguía, Barcelona | Civitatis",
+ "url_after_2": "https://www.civitatis.com/es/barcelona/entradas-sagrada-familia/",
+ "url_after_3": "https://www.civitatis.com/es/barcelona/entradas-sagrada-familia/",
+ "embedded": [
+  "window.__"
+ ]
+}
