@@ -2,6 +2,10 @@ name: Sagrada diagnostyka
 
 on:
   workflow_dispatch:   # uruchamiane tylko ręcznie (przycisk "Run workflow")
+    inputs:
+      script:
+        description: "Skrypt diagnostyczny"
+        default: "sagrada_discover2.py"
 
 permissions:
   contents: write
@@ -23,13 +27,13 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Discover
-        run: python sagrada_discover.py
+        run: python "${{ inputs.script }}"
 
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sagrada_debug
+          git add -A sagrada_debug*
           git commit -m "Diagnostyka Sagrada Familia" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase -q && git push -q && exit 0
