@@ -317,6 +317,31 @@ class Page:
 
 # ============================ serwisy ============================
 
+def _official_times(p, url, d):
+    """Ładuje stronę produktu od nowa, klika dzień i czyta godziny z odpowiedzi strony.
+    Zwraca (lista godzin z >= PEOPLE miejsc, surowe terminy) albo (None, None) gdy brak odpowiedzi."""
+    p.page.goto(url, wait_until="domcontentloaded", timeout=45000)
+    p.idle(15000, 2)
+    y, m, dd = d.split("-")
+    cell = p.page.locator(f"div[data-date-id='{dd}/{m}/{y}']")
+    for _ in range(3):
+        try:
+            cell.first.wait_for(state="visible", timeout=5000)
+            break
+        except Exception:
+            nxt = p.page.locator("[aria-label*='next month' i], [aria-label*='siguiente' i], "
+                                 ".DayPickerNavigation_rightButton__horizontalDefault")
+            if nxt.count():
+                nxt.last.click(timeout=5000)
+                p.page.wait_for_timeout(1500)
+    since = len(p.responses)
+    cell.first.click(timeout=10000)
+    _, body = p.wait_for(r"/events/available\?", since, timeout=25)
+    if body is None:
+        return None, None
+    return parse_clorian_events(body, d), json.loads(body)
+
+
 def _official_product(browser, dates, pid, name, kind, slug, fallback_price):
     offers = []
     url = f"https://tickets.sagradafamilia.org/es/1-individual/{pid}-{slug}"
@@ -348,33 +373,20 @@ def _official_product(browser, dates, pid, name, kind, slug, fallback_price):
             print(f"  oficjalny {pid} {d}: {st}")
             if st != "availability":
                 continue
-            y, m, dd = d.split("-")
-            cell = p.page.locator(f"div[data-date-id='{dd}/{m}/{y}']")
-            for _ in range(3):
-                if cell.count() and cell.first.is_visible():
-                    break
-                nxt = p.page.locator("[aria-label*='next month' i], [aria-label*='siguiente' i], "
-                                     ".DayPickerNavigation_rightButton__horizontalDefault")
-                if nxt.count():
-                    nxt.last.click(timeout=5000)
-                    p.page.wait_for_timeout(1500)
-            since = len(p.responses)
-            cell.first.click(timeout=8000)
-            _, body = p.wait_for(r"/events/available\?", since, timeout=25)
-            if body is None:
+            try:
+                times, raw = _official_times(p, url, d)
+            except Exception as e:
+                print(f"  oficjalny {pid} {d}: nie udało się odczytać godzin: {e}")
                 offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
-                                         note="dzień oznaczony jako dostępny – godzin nie udało się odczytać"))
+                                         note="dzień oznaczony jako dostępny – sprawdź godziny na stronie"))
                 continue
-            times = parse_clorian_events(body, d)
-            if not times:
-                try:
-                    ev = json.loads(body)
-                    print(f"  oficjalny {pid} {d}: {len(ev)} terminów, brak miejsc dla {PEOPLE} os.; przykład: "
-                          + json.dumps(ev[:2], ensure_ascii=False)[:600])
-                except Exception:
-                    print(f"  oficjalny {pid} {d}: nieczytelna odpowiedź: {body[:300]}")
-            if times:
+            if times is None:
+                offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
+                                         note="dzień oznaczony jako dostępny – sprawdź godziny na stronie"))
+            elif times:
                 offers.append(make_offer("Oficjalna strona", name, kind, d, price, url, times))
+            else:
+                print(f"  oficjalny {pid} {d}: {len(raw)} terminów, brak miejsc dla {PEOPLE} os.")
     finally:
         p.close()
     return offers
