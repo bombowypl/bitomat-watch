@@ -1,0 +1,20 @@
+[
+ {
+  "goto": "https://www.headout.com/tour/10117",
+  "status": 200
+ },
+ {
+  "api": "https://api.headout.com/api/v8/tour-groups/10117/calendar/?currency=EUR&include-",
+  "status": 200
+ },
+ {
+  "api": "https://api-ho.headout.com/api/v7/tour-groups/variants/?tour-group-ids=10117&pop",
+  "status": 200
+ },
+ {
+  "clicked": "check_availability"
+ },
+ {
+  "clicked": "day"
+ }
+]

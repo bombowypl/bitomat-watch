@@ -1,0 +1,758 @@
+[
+ [
+  "A",
+  "Civitatis",
+  null,
+  "inline-block rounded-sm pr-2 pl-[3.125vw] md:pt-0.5 md:pl-3 pt-[0.49vw] md:pr-5",
+  ""
+ ],
+ [
+  "svg",
+  "Civitatis",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "INPUT",
+  "¿A dónde vas a viajar?",
+  null,
+  "flex rounded-default border-solid px-3 py-2 outline-none file:border-0 file:bg-transparent file:font-medium file:text-fo",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dólar americano",
+  null,
+  "inline-flex items-center justify-center whitespace-nowrap shrink-0 rounded-full text-base outline-none focus-visible:bor",
+  "US$"
+ ],
+ [
+  "BUTTON",
+  "Ayuda",
+  null,
+  "relative inline-flex h-[8vw] w-[8vw] cursor-pointer items-center justify-center rounded-[20px] border-none bg-transparen",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Carrito vacío",
+  null,
+  "hidden lg:flex relative h-[6.667vw] w-[6.667vw] items-center justify-center rounded-full p-0 text-white md:h-10 md:w-aut",
+  ""
+ ],
+ [
+  "SECTION",
+  "Notifications alt+T",
+  null,
+  "",
+  ""
+ ],
+ [
+  "NAV",
+  "breadcrumb",
+  null,
+  "hidden lg:block",
+  "España\nBarcelona\nSagrada Familia"
+ ],
+ [
+  "BUTTON",
+  "Añadir a favoritos",
+  null,
+  "inline-flex items-center justify-center whitespace-nowrap shrink-0 rounded-full outline-none focus-visible:border-focus ",
+  "Añadir a favoritos"
+ ],
+ [
+  "SECTION",
+  "Chatbot conversacional",
+  null,
+  "bot-ui-container",
+  "¡Hola! Soy tu asistente virtual en Civit"
+ ],
+ [
+  "FORM",
+  "Enviar mensaje al bot",
+  null,
+  "bot-ui-form",
+  ""
+ ],
+ [
+  "INPUT",
+  "Escribe tu pregunta aquí",
+  null,
+  "bot-ui-input",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Enviar mensaje",
+  null,
+  "bot-ui-send-button",
+  ""
+ ],
+ [
+  "SPAN",
+  "Icon: send",
+  null,
+  "rem:tw-text-[14px]",
+  ""
+ ],
+ [
+  "SPAN",
+  "ES",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Los precios indicados de entradas o servicios no incluidos en la actividad son meramente informativos y podrían cambiar sin previo aviso.",
+  null,
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full text-base outline-none focus-visib",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Añadir a favoritos",
+  null,
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full text-base outline-none focus-visib",
+  ""
+ ],
+ [
+  "A",
+  "Visita guiada por la Sagrada Familia con entradas",
+  null,
+  "rounded-default font-bold text-base text-foreground leading-sm outline-none after:absolute after:inset-0 focus-visible:r",
+  "Visita guiada por la Sagrada Familia con"
+ ],
+ [
+  "DIV",
+  "8,4 sobre 10, (5.300)",
+  null,
+  "flex items-center gap-1 text-sm leading-5",
+  "8,4\n(5.300)"
+ ],
+ [
+  "DIV",
+  "Desde 58,78 US$",
+  null,
+  "inline-flex flex-col whitespace-nowrap leading-[normal] text-foreground items-start",
+  "Desde\n58,78 US$"
+ ],
+ [
+  "BUTTON",
+  "Añadir a favoritos",
+  null,
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full text-base outline-none focus-visib",
+  ""
+ ],
+ [
+  "A",
+  "Free tour por Barcelona",
+  null,
+  "rounded-default font-bold text-base text-foreground leading-sm outline-none after:absolute after:inset-0 focus-visible:r",
+  "Free tour por Barcelona"
+ ],
+ [
+  "DIV",
+  "9,4 sobre 10, (56.624)",
+  null,
+  "flex items-center gap-1 text-sm leading-5",
+  "9,4\n(56.624)"
+ ],
+ [
+  "BUTTON",
+  "Añadir a favoritos",
+  null,
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap shrink-0 rounded-full text-base outline-none focus-visib",
+  ""
+ ],
+ [
+  "A",
+  "Tour de Barcelona al completo con entradas",
+  null,
+  "rounded-default font-bold text-base text-foreground leading-sm outline-none after:absolute after:inset-0 focus-visible:r",
+  "Tour de Barcelona al completo con entrad"
+ ],
+ [
+  "DIV",
+  "9,3 sobre 10, (240)",
+  null,
+  "flex items-center gap-1 text-sm leading-5",
+  "9,3\n(240)"
+ ],
+ [
+  "DIV",
+  "Desde 129,32 US$",
+  null,
+  "inline-flex flex-col whitespace-nowrap leading-[normal] text-foreground items-start",
+  "Desde\n129,32 US$"
+ ],
+ [
+  "SPAN",
+  "Flag of España",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of España",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of España",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of España",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of España",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-es",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of Argentina",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-ar",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of Argentina",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-ar",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of México",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-mx",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of Portugal",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-pt",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "SPAN",
+  "Flag of Argentina",
+  null,
+  "TZMGda_flag TZMGda_flag--small TZMGda_flag-ar",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Dar like",
+  null,
+  "flex h-8 cursor-pointer items-center gap-1 rounded-[15px] border border-[#999999] px-[15px] transition-colors hover:bord",
+  ""
+ ],
+ [
+  "BUTTON",
+  "previous month",
+  "true",
+  "flex h-[8.89vw] w-[8.89vw] items-center justify-center rounded-civ-border-radius-1000 border-[.56vw] border-transparent ",
+  ""
+ ],
+ [
+  "BUTTON",
+  "next month",
+  "false",
+  "flex h-[8.89vw] w-[8.89vw] items-center justify-center rounded-civ-border-radius-1000 border-[.56vw] border-transparent ",
+  ""
+ ],
+ [
+  "UL",
+  "weekdays",
+  null,
+  "grid w-full grid-cols-7",
+  "L\nM\nX\nJ\nV\nS\nD"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_1",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "L"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_2",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "M"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_3",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "X"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_4",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "J"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_5",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "V"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_6",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "S"
+ ],
+ [
+  "BUTTON",
+  "calendar_week_7",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "D"
+ ],
+ [
+  "BUTTON",
+  "2026-12-27T23:00:00.000Z",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  ""
+ ],
+ [
+  "BUTTON",
+  "2026-12-28T23:00:00.000Z",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  ""
+ ],
+ [
+  "BUTTON",
+  "2026-12-29T23:00:00.000Z",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  ""
+ ],
+ [
+  "BUTTON",
+  "2026-12-30T23:00:00.000Z",
+  "true",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  ""
+ ],
+ [
+  "BUTTON",
+  "2026-12-31T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "1"
+ ],
+ [
+  "BUTTON",
+  "2027-01-01T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "2"
+ ],
+ [
+  "BUTTON",
+  "2027-01-02T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "3"
+ ],
+ [
+  "BUTTON",
+  "2027-01-03T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "4"
+ ],
+ [
+  "BUTTON",
+  "2027-01-04T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "5"
+ ],
+ [
+  "BUTTON",
+  "2027-01-05T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "6"
+ ],
+ [
+  "BUTTON",
+  "2027-01-06T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "7"
+ ],
+ [
+  "BUTTON",
+  "2027-01-07T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "8"
+ ],
+ [
+  "BUTTON",
+  "2027-01-08T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "9"
+ ],
+ [
+  "BUTTON",
+  "2027-01-09T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "10"
+ ],
+ [
+  "BUTTON",
+  "2027-01-10T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "11"
+ ],
+ [
+  "BUTTON",
+  "2027-01-11T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "12"
+ ],
+ [
+  "BUTTON",
+  "2027-01-12T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "13"
+ ],
+ [
+  "BUTTON",
+  "2027-01-13T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "14"
+ ],
+ [
+  "BUTTON",
+  "2027-01-14T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "15"
+ ],
+ [
+  "BUTTON",
+  "2027-01-15T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "16"
+ ],
+ [
+  "BUTTON",
+  "2027-01-16T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "17"
+ ],
+ [
+  "BUTTON",
+  "2027-01-17T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "18"
+ ],
+ [
+  "BUTTON",
+  "2027-01-18T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "19"
+ ],
+ [
+  "BUTTON",
+  "2027-01-19T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "20"
+ ],
+ [
+  "BUTTON",
+  "2027-01-20T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "21"
+ ],
+ [
+  "BUTTON",
+  "2027-01-21T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "22"
+ ],
+ [
+  "BUTTON",
+  "2027-01-22T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "23"
+ ],
+ [
+  "BUTTON",
+  "2027-01-23T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "24"
+ ],
+ [
+  "BUTTON",
+  "2027-01-24T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "25"
+ ],
+ [
+  "BUTTON",
+  "2027-01-25T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "26"
+ ],
+ [
+  "BUTTON",
+  "2027-01-26T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "27"
+ ],
+ [
+  "BUTTON",
+  "2027-01-27T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "28"
+ ],
+ [
+  "BUTTON",
+  "2027-01-28T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "29"
+ ],
+ [
+  "BUTTON",
+  "2027-01-29T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "30"
+ ],
+ [
+  "BUTTON",
+  "2027-01-30T23:00:00.000Z",
+  "false",
+  "shrink-0 rounded-civ-border-radius-1000 border-2 pr-[1.57vw] pl-[1.76vw] text-center leading-[1.15] lg:pr-[.35375rem] lg",
+  "31"
+ ],
+ [
+  "DIV",
+  "Personas",
+  null,
+  "mt-1 flex h-10 w-full cursor-pointer items-center justify-between gap-3 pr-3 pl-2 font-light text-grey-600 bg-grey-100",
+  "Personas"
+ ],
+ [
+  "svg",
+  "facebook",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "twitter",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "linkedin",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "instagram",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "pinterest",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "tiktok",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "youtube",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "facebook",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "twitter",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "linkedin",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "instagram",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "pinterest",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "tiktok",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "svg",
+  "youtube",
+  null,
+  "[object SVGAnimatedString]",
+  ""
+ ],
+ [
+  "A",
+  "Civitatis",
+  null,
+  "inline-block",
+  ""
+ ]
+]

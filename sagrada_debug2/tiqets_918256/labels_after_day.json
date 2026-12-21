@@ -1,0 +1,912 @@
+[
+ [
+  "BUTTON",
+  "Close",
+  null,
+  "cky-btn-close",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Necessary",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Functional",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Analytics",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Advertisement",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Uncategorized",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Reject All",
+  null,
+  "cky-btn cky-btn-reject",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Save My Preferences",
+  null,
+  "cky-btn cky-btn-preferences",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Accept All",
+  null,
+  "cky-btn cky-btn-accept",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select language and currency (Currently: en / USD )",
+  null,
+  "flex items-center uppercase font-medium p-2 topbar-menu-item",
+  "EN / USD"
+ ],
+ [
+  "BUTTON",
+  "Sign in",
+  null,
+  "p-2 flex items-center",
+  "Sign in"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Spain"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Catalonia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "absolute! bottom-4 right-4 py-3 px-4 text-ink-500 shadow rounded-full! max-md:hidden border-none bg-secondary-button-bg ",
+  "Gallery"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Opening hours\nOpen today: 9:00 AM - 6:00"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "",
+  "Opening hours\nOpen today: 9:00 AM - 6:00"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Fast Track"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Audio guide\nEnglish and 19 other languag"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "flex items-center",
+  "Audio guide\nEnglish and 19 other languag"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "py-3 px-4 w-full flex opacity-100 !text-ink-500 text-primary-800 rounded-sm font-medium focus:ring-outline",
+  "Fri, Jan 8"
+ ],
+ [
+  "LABEL",
+  null,
+  null,
+  "font-medium text-base block sr-only",
+  "Choose a timeslot"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Shoulders and knees must be covered"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Bring a valid photo ID; it must match th"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "What's included"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Fast-track entry"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Downloadable audio guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Entry to the Sagrada Familia towers"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Meeting point"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "!absolute right-0 top-0 m-4 w-10 h-10 border-0 shadow bg-tertiary-button-bg text-primary-text hover:bg-tertiary-button-h",
+  "Expand map"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Description"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Instructions"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Enter through Gate C at the Nativity Faç"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Please note that you have guaranteed ent"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Make sure to bring a valid ID"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Download the audio guide app on your sma"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Additional info"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Wheelchair accessible"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4 col-span-2",
+  "Provider: Junta Constructora del Temple "
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Sagrada Familia is a church. Wear a chur"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "A sign guide is available in Spanish Sig"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "A descriptive audio guide is available i"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Use of headphones is mandatory for audio"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Visitors need to maintain silence inside"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Visits may continue to take place as usu"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Reschedule and cancellation policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "pl-4",
+  "Cancel for free until 48 hours before yo"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "pl-4",
+  "Rescheduling is possible until 48 hours "
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "5 out of 5 stars: 44659 reviews (79%)\n5\n"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "4 out of 5 stars: 9207 reviews (16%)\n4\n9"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "3 out of 5 stars: 1674 reviews (3%)\n3\n16"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "2 out of 5 stars: 442 reviews (1%)\n2\n442"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "1 out of 5 stars: 649 reviews (1%)\n1\n649"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -left-4",
+  "Previous"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -right-4",
+  "Next"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Park Güell: Entry + Audio Guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Aerobús Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Barcelona City Audioguide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Park Güell: Entry Ticket + Audio Guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Batlló: Standard Entrance Ticket (B"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Barcelona Bus Turístic: Hop-on Hop-off B"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sant Pau Art Nouveau Site: Skip The Line"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Park Güell: Skip The Line Ticket + Guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "City Tour Barcelona: 24-Hr or 48-Hr Hop-"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Milà - La Pedrera: Entry Ticket + A"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Barcelona Aquarium: Flexi-Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "FC Barcelona Museum: Barça Immersive Tou"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "FC Barcelona Museum: Total Experience"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Fast Track Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Moco Museum Barcelona: Skip The Line Tic"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -left-4",
+  "Previous"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -right-4",
+  "Next"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Explore"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "London"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "New York"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Paris"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Rome"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "All Destinations"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Company"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Tiqets Blog"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "About us"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Jobs"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Responsible Disclosure"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Newsroom"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Support"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Help Center"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Help Center for Suppliers"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Terms & Conditions"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Customer Reviews Policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Privacy Policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Tiqets App"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Partnerships"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Become a Supplier"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Become a Distributor"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "English"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Català"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Čeština"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Dansk"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Deutsch"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Ελληνικά"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Español"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Français"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "한국어"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Italiano"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Nederlands"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "日本語"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Português"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Polski"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Русский"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Svenska"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "中文"
+ ]
+]

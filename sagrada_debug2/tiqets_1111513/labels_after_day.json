@@ -1,0 +1,947 @@
+[
+ [
+  "BUTTON",
+  "Close",
+  null,
+  "cky-btn-close",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Necessary",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Functional",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Analytics",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Advertisement",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Uncategorized",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Reject All",
+  null,
+  "cky-btn cky-btn-reject",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Save My Preferences",
+  null,
+  "cky-btn cky-btn-preferences",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Accept All",
+  null,
+  "cky-btn cky-btn-accept",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select language and currency (Currently: en / USD )",
+  null,
+  "flex items-center uppercase font-medium p-2 topbar-menu-item",
+  "EN / USD"
+ ],
+ [
+  "BUTTON",
+  "Sign in",
+  null,
+  "p-2 flex items-center",
+  "Sign in"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Spain"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Catalonia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "items-center",
+  "Sagrada Familia: Skip The Line Ticket + "
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Duration\n1h 30mins - 5h"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Fast Track"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Live guide\nEnglish and 9 other languages"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "flex items-center",
+  "Live guide\nEnglish and 9 other languages"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start gap-x-4",
+  "Max group size\n8 - 30"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Providers:\nSee detail"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "360 Tourism Marketing Services SL - DIST"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "4 YOU BARCELONA, S.L.\n\nRegistered addres"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Amigo Group Europa S.L\n\nRegistered addre"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "BCN Local Experiences\n\nRegistered addres"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Blanca Espa / ICONO Spain Tours\n\nRegiste"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "City Wonders\n\nRegistered address: 6-9 Tr"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Crown Tours srl\n\nRegistered address: Cor"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Flagship Walks US (EUR)\n\nRegistered addr"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Gofora LLC - €\n\nRegistered address: 4 Da"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Julia Travel\n\nRegistered address: Calle "
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Mercè Costa Nicolau\n\nRegistered address:"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Meritxell Iglesias Carbonell\n\nRegistered"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Mireia de Lasaosa Rosicart\n\nRegistered a"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Nhue Concierge S.L.\n\nRegistered address:"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Robbert Reurings\n\nRegistered address: Jo"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "TTP Cultural Experiences S.L\n\nRegistered"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Tours and the City\n\nRegistered address: "
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "YouOnTour Reisebüro GmbH\n\nRegistered add"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Ibe tours\n\nRegistered address: Calle Con"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Granada Incoming Card SL\n\nRegistered add"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "In-Out Barcelona Tours\n\nRegistered addre"
+ ],
+ [
+  "LABEL",
+  null,
+  null,
+  "font-medium text-base block sr-only",
+  "Select the guide language"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "What's included"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Skip-the-line entry"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Guided tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Sagrada Familia: Small Group Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Sagrada Familia: Guided Tour + Tower Acc"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Barcelona: Small Group Guided Tour + Sag"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Description"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Opening hours"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Reschedule and cancellation policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "pl-4",
+  "Free cancellation options available"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "pl-4",
+  "Rescheduling options available"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "5 out of 5 stars: 12184 reviews (82%)\n5\n"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "4 out of 5 stars: 1674 reviews (11%)\n4\n1"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "3 out of 5 stars: 427 reviews (3%)\n3\n427"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "2 out of 5 stars: 191 reviews (1%)\n2\n191"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-center mb-1",
+  "1 out of 5 stars: 377 reviews (2%)\n1\n377"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -left-4",
+  "Previous"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -right-4",
+  "Next"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Palau Güell (Güell Palace): Entry Ticket"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Park Güell: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Small Group Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Park Güell & Gaudi House Museum: Entry T"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Gaudí's Casa Vicens: Guided Visit"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Milà - La Pedrera: Entry Ticket + A"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour + Tower Acc"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Batlló: Standard Entrance Ticket (B"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Small Group Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Palau de la Música Catalana: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "FC Barcelona Museum: Barça Immersive Tou"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Milà - La Pedrera: Entry Ticket + A"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Small Group Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Casa Batlló: Premium Entrance Ticket (Go"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Codorníu Winery: Guided Tour + Cava & Ch"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour + Tower Acc"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Montserrat Cable Car: Descent Trip"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "flex items-start text-sm text-ink-300 ms-0.5",
+  "Sagrada Familia: Guided Tour"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -left-4",
+  "Previous"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "rounded-full p-0 shadow focus:ring-outline bg-ink-500 absolute anim-reveal top-1/2 z-10 -translate-y-1/2 -right-4",
+  "Next"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden text-purple-500",
+  "BESTSELLER"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "inline after:content-[\"•\"] after:mx-2 after:text-ink-300 last:after:hidden",
+  "BARCELONA"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Explore"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "London"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "New York"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Paris"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Rome"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "All Destinations"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Company"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Tiqets Blog"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "About us"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Jobs"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Responsible Disclosure"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Newsroom"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Support"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Help Center"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Help Center for Suppliers"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Terms & Conditions"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Customer Reviews Policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Privacy Policy"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Tiqets App"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "w-full peer",
+  "Partnerships"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Become a Supplier"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Become a Distributor"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "English"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Català"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Čeština"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Dansk"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Deutsch"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Ελληνικά"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Español"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Français"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "한국어"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Italiano"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Nederlands"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "日本語"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Português"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Polski"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Русский"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Svenska"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "中文"
+ ]
+]

@@ -1,0 +1,646 @@
+[
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center white-space_nowrap",
+  "1. Sagrada Familia Fast-Track ..."
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center m_0_0.5rem select_none d_inline text_semantic.icon.grey.2",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center white-space_nowrap",
+  "2. Tickets"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center m_0_0.5rem select_none d_inline text_semantic.icon.grey.2",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center white-space_nowrap",
+  "3. Confirm & pay"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center [&_svg]:mb_space.2",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Sign in",
+  null,
+  "d_flex justify_center w_100% border_1px_solid overflow_hidden rounded_radius.8 hover:cursor_pointer hover:transition_bac",
+  "Sign in"
+ ],
+ [
+  "BUTTON",
+  "January 6, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Wed\nJan 6\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 7, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Thu\nJan 7\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 8, 2027, Price $42.84, Selected, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Fri\nJan 8\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 9, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Sat\nJan 9\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 10, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Sun\nJan 10\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 11, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Mon\nJan 11\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "January 12, 2027, Price $42.84, Available",
+  "false",
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px h_revert shrink_0 gro",
+  "Tue\nJan 12\n$42.84"
+ ],
+ [
+  "BUTTON",
+  "View more dates",
+  null,
+  "d_flex flex_column items_center justify_center pos_relative rounded_radius.8 cursor_pointer w_77px pl_space.8 pr_space.8",
+  "More dates"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center text_core.grey.800",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center ml_-space.4 mt_space.2",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select, Hosted Entry, $42.84",
+  "false",
+  "d_flex justify_center w_100% border_1px_solid overflow_hidden rounded_radius.8 hover:cursor_pointer hover:transition_bac",
+  "Select"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Hosted assistance at entry"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "30-min introductory commentary"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Expert English-speaking host"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Fast-track entry to Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Access to the Sagrada Familia Museum"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center text_semantic.surface.dark.success.1 mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center ml_-space.4 mt_space.2",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center ml_-space.4 mt_space.2",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select, Guided Tour, from $57.84",
+  "false",
+  "d_flex justify_center w_100% border_1px_solid overflow_hidden rounded_radius.8 hover:cursor_pointer hover:transition_bac",
+  "Select"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "1-1.5 hour guided tour of Sagrada Famili"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Expert English-speaking guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Fast-track entry to Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Access to the Sagrada Familia Museum"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center text_semantic.surface.dark.success.1 mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center ml_-space.4 mt_space.2",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center mt_space.2 self_auto",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center ml_-space.4 mt_space.2",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select, English Guided Tour + Tower Access, from $116.75",
+  "false",
+  "d_flex justify_center w_100% border_1px_solid overflow_hidden rounded_radius.8 hover:cursor_pointer hover:transition_bac",
+  "Select"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "One-way elevator access to Sagrada Tower"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Expert English-speaking guide"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "1.guided tour of Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Fast-track entry to Sagrada Familia"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Access to the Sagrada Familia Museum"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "Note: On your way down from the tower, y"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center self_flex-start! mt_3px",
+  ""
+ ],
+ [
+  "BUTTON",
+  "edit date and time",
+  null,
+  "p_0.125rem [&:hover]:rounded_2px self_flex-start! mt_3px",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select an option",
+  "false",
+  "d_flex justify_center w_100% border_1px_solid overflow_hidden rounded_radius.12 hover:cursor_pointer hover:transition_ba",
+  "Select an option"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center w_[12px] h_[12px] mt_space.2",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Help center"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "New York"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Las Vegas"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Rome"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Paris"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "London"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Dubai"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "+241 more"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Our story"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Careers"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Newsroom"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Company blog"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Travel blog"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Experience providers"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Affiliates"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex mb_[0.75rem] text_core.grey.700",
+  "Creators & influencers"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center justify_center w_28 h_28 text_semantic.text.grey.3",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center justify_center w_28 h_28 text_semantic.text.grey.3",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center justify_center w_28 h_28 text_semantic.text.grey.3",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center justify_center w_28 h_28 text_semantic.text.grey.3",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "d_flex items_center justify_center w_28 h_28 text_semantic.text.grey.3",
+  ""
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "self_center",
+  ""
+ ]
+]

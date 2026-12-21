@@ -1,0 +1,34 @@
+[
+ {
+  "url": "https://cdn-cookieyes.com/client_data/f80f2e14a901322599758bc3/IV2pipng.json",
+  "status": 200,
+  "method": "GET"
+ },
+ {
+  "url": "https://cdn-cookieyes.com/client_data/f80f2e14a901322599758bc3/config/hL_vhSpo.json",
+  "status": 200,
+  "method": "GET"
+ },
+ {
+  "url": "https://cdn-cookieyes.com/client_data/f80f2e14a901322599758bc3/audit-table/FQuCHPIB.json",
+  "status": 200,
+  "method": "GET"
+ },
+ {
+  "url": "https://www.tiqets.com/web_api/account/b2c/data",
+  "status": 200,
+  "method": "GET",
+  "body": "{\"isAuthenticated\":false}"
+ },
+ {
+  "url": "https://www.tiqets.com/web_api/availability/groups?groupId=1111513&productIds=1119925%2C1106452%2C1105971%2C1136297&fromDate=2026-12-21&numberOfDaysToFetch=7&currency=USD&salesChannel=tiqets.com",
+  "status": 200,
+  "method": "GET",
+  "body": "{\"pagination\":{\"firstCalendarDate\":\"2026-12-22\",\"lastCalendarDate\":\"2027-06-18\"},\"dates\":[{\"date\":\"2026-12-22\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":84.35}},{\"productId\":1106452,\"listingPrice\":{\"price\":116.39}},{\"productId\":1119925,\"listingPrice\":{\"price\":80.08}}],\"listingPrice\":{\"price\":80.08}},{\"date\":\"2026-12-23\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":98.24}},{\"productId\":1106452,\"listingPrice\":{\"price\":160.17}},{\"productId\":1119925,\"listingPrice\":{\"price\":80.08}}],\"listingPrice\":{\"price\":80.08}},{\"date\":\"2026-12-24\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":98.24}},{\"productId\":1119925,\"listingPrice\":{\"price\":148.42}}],\"listingPrice\":{\"price\":98.24}},{\"date\":\"2026-12-25\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":116.39}},{\"productId\":1119925,\"listingPrice\":{\"price\":182.06}}],\"listingPrice\":{\"price\":116.39}},{\"date\":\"2026-12-26\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":138.81}}],\"listingPrice\":{\"price\":138.81}},{\"date\":\"2026-12-27\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":116.39}},{\"productId\":1119925,\"listingPrice\":{\"price\":142.01}}],\"listingPrice\":{\"price\":116.39}},{\"date\":\"2026-12-28\",\"availableProducts\":[{\"productId\":1105971,\"listingPrice\":{\"price\":130.7}},{\"productId\":1119925,\"listingPrice\":{\"price\":145.22}}],\"listingPrice\":{\"price\":130.7}}]}"
+ },
+ {
+  "url": "https://directory.cookieyes.com/api/v1/ip",
+  "status": 200,
+  "method": "GET"
+ }
+]

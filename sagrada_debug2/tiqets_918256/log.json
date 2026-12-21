@@ -1,0 +1,23 @@
+[
+ {
+  "goto": "https://www.tiqets.com/en/barcelona-attractions-c66342/tickets-for-sagrada-familia-p918256/",
+  "status": 200
+ },
+ {
+  "cookies": "rejected"
+ },
+ {
+  "clicked": "select_date"
+ },
+ {
+  "not_found": "day",
+  "count": 0
+ },
+ {
+  "clicked": "day_any"
+ },
+ {
+  "not_found": "timeslot",
+  "count": 0
+ }
+]

@@ -1,0 +1,233 @@
+[
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn-cookies-primary",
+  "Aceptar todas"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn-cookies-primary",
+  "Rechazar opcionales"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn-cookies-secondary",
+  "Configurar"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "clickable option_shopping_cart",
+  "Mi cesta"
+ ],
+ [
+  "A",
+  null,
+  null,
+  "",
+  "Mi cesta"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "option_language",
+  "Español"
+ ],
+ [
+  "A",
+  null,
+  null,
+  "",
+  "Español"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "dropdown-toggle btn btn-default",
+  "Español"
+ ],
+ [
+  "DIV",
+  null,
+  null,
+  "edit clickable border-round",
+  ""
+ ],
+ [
+  "DIV",
+  null,
+  null,
+  "event-selector",
+  "11:45 - 16:45"
+ ],
+ [
+  "DIV",
+  null,
+  null,
+  "event-selector",
+  "17:00 - 17:15"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "11:45"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "12:15"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "12:45"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "13:00"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "13:15"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "13:30"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "13:45"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "14:00"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "14:15"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "14:30"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "14:45"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "event ",
+  "16:45"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn btn-custom btn-custom-addToCart disabled",
+  "CONTINUAR"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  ""
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "C/ Mallorca, 401"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "08013, Barcelona"
+ ],
+ [
+  "LI",
+  null,
+  null,
+  "",
+  "CIF: G58302928"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn btn-link",
+  "Política de devoluciones"
+ ],
+ [
+  "SPAN",
+  null,
+  null,
+  "btn btn-link",
+  "Política de cookies"
+ ],
+ [
+  "BUTTON",
+  null,
+  null,
+  "btn btn-link",
+  "Gestión de cookies"
+ ]
+]

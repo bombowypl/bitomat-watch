@@ -1,0 +1,121 @@
+[
+ [
+  "BUTTON",
+  "Close",
+  null,
+  "cky-btn-close",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Necessary",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Functional",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "INPUT",
+  "Enable Functional",
+  null,
+  "",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Analytics",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "INPUT",
+  "Enable Analytics",
+  null,
+  "",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Advertisement",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "INPUT",
+  "Enable Advertisement",
+  null,
+  "",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Uncategorized",
+  null,
+  "cky-accordion-btn",
+  ""
+ ],
+ [
+  "INPUT",
+  "Enable Uncategorized",
+  null,
+  "",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Reject All",
+  null,
+  "cky-btn cky-btn-reject",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Save My Preferences",
+  null,
+  "cky-btn cky-btn-preferences",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Accept All",
+  null,
+  "cky-btn cky-btn-accept",
+  ""
+ ],
+ [
+  "BUTTON",
+  "Select language and currency (Currently: en / USD )",
+  null,
+  "flex items-center uppercase font-medium p-2 topbar-menu-item",
+  "EN / USD"
+ ],
+ [
+  "A",
+  "Help",
+  null,
+  "p-2 flex items-center no-underline",
+  "Help"
+ ],
+ [
+  "BUTTON",
+  "Sign in",
+  null,
+  "p-2 flex items-center",
+  "Sign in"
+ ],
+ [
+  "A",
+  "Trustpilot widget",
+  null,
+  "absolute block w-full h-full",
+  ""
+ ]
+]
