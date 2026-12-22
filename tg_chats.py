@@ -7,6 +7,10 @@ import urllib.request
 
 TOKEN = os.environ["TELEGRAM_TOKEN"].strip()
 OWNERS = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_IDS", "").split(",") if c.strip()]
+from pathlib import Path
+_f = Path(__file__).with_name("telegram_chats.txt")
+if _f.exists():
+    OWNERS = list(dict.fromkeys(OWNERS + [l.strip() for l in _f.read_text().splitlines() if l.strip() and not l.startswith("#")]))
 
 
 def api(method, payload=None):

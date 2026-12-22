@@ -33,6 +33,16 @@ STATE = Path(__file__).with_name("state.json")
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 CHAT_IDS = [c.strip() for c in os.environ.get("TELEGRAM_CHAT_IDS", "").split(",") if c.strip()]
 
+def _extra_chat_ids():
+    from pathlib import Path as _P
+    f = _P(__file__).with_name("telegram_chats.txt")
+    if not f.exists():
+        return []
+    return [l.strip() for l in f.read_text().splitlines() if l.strip() and not l.strip().startswith("#")]
+
+
+CHAT_IDS = list(dict.fromkeys(CHAT_IDS + _extra_chat_ids()))
+
 
 def telegram(text):
     print("TELEGRAM:", text.replace("\n", " / "))
