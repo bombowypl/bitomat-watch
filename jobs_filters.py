@@ -45,9 +45,15 @@ KRAKOW_AREA = re.compile(
 REMOTE = re.compile(r"\bzdaln|\bremote\b|home ?office|praca z domu|\bfully remote|100% remote|anywhere in poland")
 HYBRID = re.compile(r"hybryd|hybrid")
 POLAND = re.compile(r"polska|poland|\bpl\b|cala polska|whole poland|polsce")
+PL_CITY = re.compile(r"krakow|warszawa|warsaw|wroclaw|gdansk|gdynia|poznan|lodz|katowice|lublin|bialystok|"
+                     r"szczecin|bydgoszcz|torun|rzeszow|kielce|olsztyn|opole|gliwice|tarnow|sopot|czestochowa|radom|bielsko")
 FOREIGN_ONLY = re.compile(r"\b(germany|niemcy|uk|united kingdom|london|usa|united states|india|ireland|spain|"
                           r"portugal|czech|romania|hungary|ukraine|netherlands|france|italy|mexico|brazil|"
-                          r"philippines|china|singapore)\b")
+                          r"philippines|china|singapore|los angeles|new york|san francisco|chicago|boston|seattle|austin|"
+                          r"toronto|berlin|munich|monachium|hamburg|frankfurt|amsterdam|paris|madrid|barcelona|lisbon|"
+                          r"dublin|prague|praga|bucharest|budapest|kyiv|kijow|lviv|lwow|vilnius|wilno|riga|tallinn|"
+                          r"bangalore|bengaluru|hyderabad|pune|chennai|manila|cairo|dubai|tel aviv|sydney|melbourne|"
+                          r"zurich|geneva|vienna|wieden|stockholm|oslo|copenhagen|helsinki|brussels|bruksela|milan|rome)\b")
 
 # --- umowa: tylko umowa o pracę (gdy podano typ umowy) ---
 UOP = re.compile(r"umowa o prace|umowie o prace|\buop\b|permanent|employment contract|contract of employment|"
@@ -91,7 +97,7 @@ def location_ok(locations_text, workplace_text="", remote_flag=None):
         return True
     if fully_remote:
         # zdalna oferta zagraniczna (bez Polski) -> odrzuć
-        if FOREIGN_ONLY.search(loc) and not POLAND.search(loc):
+        if FOREIGN_ONLY.search(loc) and not POLAND.search(loc) and not PL_CITY.search(loc):
             return False
         return True
     return False
