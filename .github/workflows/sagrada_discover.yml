@@ -1,4 +1,4 @@
-name: Sagrada diagnostyka
+name: Diagnostyka
 
 on:
   workflow_dispatch:   # uruchamiane tylko ręcznie (przycisk "Run workflow")
@@ -13,7 +13,7 @@ permissions:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -33,8 +33,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A sagrada_debug*
-          git commit -m "Diagnostyka Sagrada Familia" || exit 0
+          for d in sagrada_debug* jobs_debug*; do [ -e "$d" ] && git add -A "$d"; done
+          git commit -m "Diagnostyka: ${{ inputs.script }}" || exit 0
           for i in 1 2 3 4 5; do
             git pull --rebase -q && git push -q && exit 0
             sleep 5
