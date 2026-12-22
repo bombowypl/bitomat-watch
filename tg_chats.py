@@ -19,6 +19,18 @@ def api(method, payload=None):
     return json.loads(urllib.request.urlopen(req, timeout=20).read())
 
 
+if os.environ.get("MODE") == "test":
+    ok = 0
+    for i, chat in enumerate(OWNERS, 1):
+        try:
+            api("sendMessage", {"chat_id": chat, "text": "✅ Wiadomość testowa: alerty (bitomaty, Sagrada Familia, oferty pracy) docierają na ten czat."})
+            ok += 1
+            print(f"odbiorca {i}: OK")
+        except Exception as e:
+            print(f"odbiorca {i}: BŁĄD {type(e).__name__} {getattr(e, 'code', '')}")
+    print(f"Wysłano {ok}/{len(OWNERS)}")
+    raise SystemExit(0)
+
 chats = {}
 for u in api("getUpdates", {"allowed_updates": []}).get("result", []):
     for key in ("message", "edited_message", "channel_post", "my_chat_member", "chat_member"):

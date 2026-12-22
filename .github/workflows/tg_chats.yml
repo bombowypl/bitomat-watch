@@ -2,6 +2,10 @@ name: Telegram - numery czatów
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = wyślij wiadomość testową do odbiorców; puste = pokaż kto pisał do bota"
+        default: ""
 
 jobs:
   chats:
@@ -13,4 +17,5 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          MODE: ${{ inputs.mode }}
         run: python3 tg_chats.py
