@@ -1,0 +1,27 @@
+{
+ "jjit_match": {
+  "status": 200,
+  "len": 331031,
+  "head": "{\"data\":[{\"guid\":\"050ec89f-b8e9-4b5e-9073-1a41939aa5e2\",\"slug\":\"archdesk-project-manager-krakow-pm\",\"title\":\"Project Manager\",\"workplaceType\":\"hybrid\",\"workingTime\":\"full_time\",\"experienceLevel\":\"mid\",\"category\":{\"key\":\"pm\",\"parentKey\":null},\"city\":\"Kraków\",\"street\":\"Opolska 110\",\"latitude\":50.08803"
+ },
+ "jjit_newest": {
+  "status": 200,
+  "len": 301520,
+  "head": "{\"data\":[{\"guid\":\"1c736b74-f720-4092-b3cb-d2a603dcd8a0\",\"slug\":\"peoplemore-p-s-a--product-manager---ai-newsroom-tools-german-b2--krakow-pm\",\"title\":\"Product Manager – AI Newsroom Tools (German B2)\",\"workplaceType\":\"remote\",\"workingTime\":\"b2b_contract\",\"experienceLevel\":\"senior\",\"category\":{\"key\":\"pm"
+ },
+ "jjit_pubdate": {
+  "status": 200,
+  "len": 61869,
+  "head": "{\"data\":[{\"guid\":\"f27babc8-755b-45da-b7c8-8924f8cabc0d\",\"slug\":\"answear-com-s-a--mobile-app-project-manager-m-k--krakow-pm-c3c25559\",\"title\":\"Mobile App Project Manager (m/k)\",\"workplaceType\":\"remote\",\"workingTime\":\"full_time\",\"experienceLevel\":\"mid\",\"category\":{\"key\":\"pm\",\"parentKey\":null},\"city\":\""
+ },
+ "jjit_cat": {
+  "status": 200,
+  "len": 307120,
+  "head": "{\"data\":[{\"guid\":\"e9add343-18fd-47bb-9500-c06fffd92a9d\",\"slug\":\"cerebre-product-manager-wroclaw-pm\",\"title\":\"Product Manager\",\"workplaceType\":\"remote\",\"workingTime\":\"full_time\",\"experienceLevel\":\"senior\",\"category\":{\"key\":\"pm\",\"parentKey\":null},\"city\":\"Wrocław\",\"street\":\"100% remote\",\"latitude\":51.1"
+ },
+ "rocket_match": {
+  "status": 200,
+  "len": 289588,
+  "head": "{\"data\":[{\"guid\":\"ca99984f-5e79-4569-b63f-3688cb581a44\",\"slug\":\"konkret-spolka-z-ograniczona-odpowiedzialnoscia-project-manager-krakow-pm\",\"title\":\"Project Manager\",\"workplaceType\":\"hybrid\",\"workingTime\":\"full_time\",\"experienceLevel\":\"mid\",\"category\":{\"key\":\"pm\",\"parentKey\":null},\"city\":\"Kraków\",\"st"
+ }
+}
