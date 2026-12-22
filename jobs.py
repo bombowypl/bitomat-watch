@@ -107,7 +107,7 @@ def src_pracuj():
                                    locations="; ".join(places[:6]) + (f" (+{len(places) - 6})" if len(places) > 6 else ""),
                                    workplace=", ".join(modes), contract=", ".join(g.get("typesOfContract") or []),
                                    level=", ".join(g.get("positionLevels") or []), salary=g.get("salaryDisplayText") or "",
-                                   published=g.get("lastPublicated") or "",
+                                   published=g.get("initialPublicated") or g.get("lastPublicated") or "",
                                    remote=any("zdaln" in F.norm(x) for x in modes)))
             time.sleep(0.4)
     return out
@@ -135,7 +135,8 @@ def _jjit_like(base, source):
                                f"{base}/job-offer/{o.get('slug')}",
                                locations="; ".join(dict.fromkeys(cities)), workplace=o.get("workplaceType", ""),
                                contract=contract, level=o.get("experienceLevel", ""), salary=sal,
-                               published=o.get("publishedAt", ""), remote=o.get("workplaceType") == "remote"))
+                               published=min([d for d in (o.get("lastPublishedAt"), o.get("publishedAt")) if d] or [""]),
+                               remote=o.get("workplaceType") == "remote"))
             time.sleep(0.2)
     return out
 
@@ -165,7 +166,7 @@ def src_nofluff():
             out.append(job("No Fluff Jobs", p.get("title"), p.get("name"), f"https://nofluffjobs.com/pl/job/{p.get('url')}",
                            locations="; ".join(dict.fromkeys(cities)), workplace=loc.get("type", ""),
                            contract=contract, level=", ".join(p.get("seniority") or []), salary=salary,
-                           published=dt.datetime.fromtimestamp((p.get("renewed") or p.get("posted") or 0) / 1000, dt.timezone.utc).isoformat(),
+                           published=dt.datetime.fromtimestamp((p.get("posted") or p.get("renewed") or 0) / 1000, dt.timezone.utc).isoformat(),
                            remote=bool(p.get("fullyRemote") or loc.get("fullyRemote"))))
     return out
 
@@ -355,16 +356,17 @@ def accept(j):
     if not ok:
         return False
     lv = F.norm(j["level"])
-    if re.search(r"ekspert|expert|dyrektor|director|c-level|c_level|head|prezes|executive", lv) and \
-            not re.search(r"junior|mid|regular|specjalist|specialist|asystent|assistant", lv):
-        return False
+    if re.search(r"senior|starszy|ekspert|expert|dyrektor|director|c-level|c_level|head|prezes|executive|lead", lv) and \
+            not re.search(r"junior|mid|regular|asystent|assistant|mlodszy|praktykant|stazyst|intern|trainee|"
+                          r"specjalista / specjalistka \(mid", lv):
+        return False   # poziom senior/ekspert w ogłoszeniu -> nie wysyłamy
     return True
 
 
 def fmt_date(s):
     try:
         x = dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(TZ)
-        return x.strftime("%d.%m %H:%M")
+        return x.strftime("%d.%m.%Y")
     except Exception:
         return s[:16] if s else ""
 
@@ -377,14 +379,11 @@ def fmt_job(j, sources=None):
     info = [x for x in (j["contract"], j["level"][:60]) if x]
     if info:
         lines.append("📄 " + " · ".join(info))
-    note = level_note(j)
-    if note:
-        lines.append(note)
     if j["salary"]:
         lines.append(f"💰 {j['salary']}")
     src = ", ".join(sources or [j["source"]])
     pub = fmt_date(j["published"])
-    lines.append(f"🔎 {src}" + (f" · {pub}" if pub else ""))
+    lines.append(f"🔎 {src}" + (f" · dodana {pub}" if pub else ""))
     lines.append(f"🔗 {j['url']}")
     return "\n".join(lines)
 
