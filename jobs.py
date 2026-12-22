@@ -72,10 +72,10 @@ def post(url, body, **kw):
 
 
 def job(source, title, company, url, locations="", workplace="", contract="", level="", salary="",
-        published="", remote=None, extra=""):
+        published="", remote=None, extra="", bumped=""):
     return {"source": source, "title": (title or "").strip(), "company": (company or "").strip(), "url": url,
             "locations": locations, "workplace": workplace, "contract": contract, "level": level,
-            "salary": salary, "published": published, "remote": remote, "extra": extra}
+            "salary": salary, "published": published, "remote": remote, "extra": extra, "bumped": bumped or ""}
 
 
 # ============================ portale ============================
@@ -108,6 +108,7 @@ def src_pracuj():
                                    workplace=", ".join(modes), contract=", ".join(g.get("typesOfContract") or []),
                                    level=", ".join(g.get("positionLevels") or []), salary=g.get("salaryDisplayText") or "",
                                    published=g.get("initialPublicated") or g.get("lastPublicated") or "",
+                                   bumped=g.get("lastPublicated") or "",
                                    remote=any("zdaln" in F.norm(x) for x in modes)))
             time.sleep(0.4)
     return out
@@ -136,6 +137,7 @@ def _jjit_like(base, source):
                                locations="; ".join(dict.fromkeys(cities)), workplace=o.get("workplaceType", ""),
                                contract=contract, level=o.get("experienceLevel", ""), salary=sal,
                                published=min([d for d in (o.get("lastPublishedAt"), o.get("publishedAt")) if d] or [""]),
+                               bumped=max([d for d in (o.get("lastPublishedAt"), o.get("publishedAt")) if d] or [""]),
                                remote=o.get("workplaceType") == "remote"))
             time.sleep(0.2)
     return out
@@ -167,6 +169,7 @@ def src_nofluff():
                            locations="; ".join(dict.fromkeys(cities)), workplace=loc.get("type", ""),
                            contract=contract, level=", ".join(p.get("seniority") or []), salary=salary,
                            published=dt.datetime.fromtimestamp((p.get("posted") or p.get("renewed") or 0) / 1000, dt.timezone.utc).isoformat(),
+                           bumped=dt.datetime.fromtimestamp((p.get("renewed") or 0) / 1000, dt.timezone.utc).isoformat() if p.get("renewed") else "",
                            remote=bool(p.get("fullyRemote") or loc.get("fullyRemote"))))
     return out
 
@@ -343,6 +346,9 @@ def level_note(j):
     return ""
 
 
+# źródła, w których "podbicie" to świadoma akcja firmy (No Fluff Jobs odświeża automatycznie co dzień -> pomijamy)
+BUMP_SOURCES = {"Pracuj.pl", "Just Join IT", "RocketJobs"}
+
 IT_SOURCES = {"Just Join IT", "No Fluff Jobs", "Motorola Solutions", "Aptiv", "Sabre", "Akamai", "Hitachi Energy",
               "Ericsson", "Nokia", "Ocado Technology", "Software Mind", "Netguru", "Synerise"}
 
@@ -361,6 +367,24 @@ def accept(j):
                           r"specjalista / specjalistka \(mid", lv):
         return False   # poziom senior/ekspert w ogłoszeniu -> nie wysyłamy
     return True
+
+
+def parse_ts(s):
+    try:
+        x = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        return x if x.tzinfo else x.replace(tzinfo=TZ)
+    except Exception:
+        return None
+
+
+def real_bump(j):
+    """Data podbicia, jeśli jest istotna: późniejsza od dodania o >= 1 dzień i nie w przyszłości."""
+    a, b = parse_ts(j.get("published", "")), parse_ts(j.get("bumped", ""))
+    if not b or b > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5):
+        return None
+    if a and b - a < dt.timedelta(days=1):
+        return None
+    return b
 
 
 def fmt_date(s):
@@ -383,7 +407,13 @@ def fmt_job(j, sources=None):
         lines.append(f"💰 {j['salary']}")
     src = ", ".join(sources or [j["source"]])
     pub = fmt_date(j["published"])
-    lines.append(f"🔎 {src}" + (f" · dodana {pub}" if pub else ""))
+    dates = []
+    if pub:
+        dates.append(f"dodana {pub}")
+    rb = real_bump(j)
+    if rb:
+        dates.append(f"podbita {rb.astimezone(TZ).strftime('%d.%m.%Y')}")
+    lines.append(f"🔎 {src}" + (" · " + " · ".join(dates) if dates else ""))
     lines.append(f"🔗 {j['url']}")
     return "\n".join(lines)
 
@@ -450,8 +480,19 @@ def main():
     print(f"Pasujące oferty (po deduplikacji): {len(merged)}")
 
     now = dt.datetime.now(TZ).isoformat(timespec="minutes")
-    new = [v for k, v in merged.items() if k not in seen]
+    # stan: seen[key] = {"first": kiedy zobaczona, "bump": ostatnio znana data podbicia}
+    seen = {k: (v if isinstance(v, dict) else {"first": v, "bump": None}) for k, v in seen.items()}
+    new, bumped = [], []
+    for k, v in merged.items():
+        rb = real_bump(v["job"])
+        if k not in seen:
+            new.append(v)
+        elif rb and seen[k].get("bump") is not None and v["job"]["source"] in BUMP_SOURCES:
+            prev = parse_ts(seen[k]["bump"]) if seen[k]["bump"] else None
+            if prev is None or rb - prev >= dt.timedelta(days=1):
+                bumped.append(v)
     new.sort(key=lambda v: sort_key(v["job"]), reverse=True)
+    bumped.sort(key=lambda v: real_bump(v["job"]).timestamp(), reverse=True)
 
     if not state.get("digest_sent"):
         ok = [n for n, s in status.items() if s == "ok"]
@@ -465,21 +506,28 @@ def main():
             part = new[i:i + 8]
             telegram("\n\n".join(f"{i + n + 1}. " + fmt_job(v["job"], v["sources"]) for n, v in enumerate(part)))
         state["digest_sent"] = now
-    elif new:
-        if len(new) <= MAX_SINGLE_MESSAGES:
-            for v in new:
-                telegram(f"{TITLE}: nowa oferta\n" + fmt_job(v["job"], v["sources"]))
-        else:
-            telegram(f"{TITLE}: {len(new)} nowych ofert naraz – zestawienie:")
-            for i in range(0, len(new), 8):
-                part = new[i:i + 8]
-                telegram("\n\n".join(f"{i + n + 1}. " + fmt_job(v["job"], v["sources"]) for n, v in enumerate(part)))
+    else:
+        # najpierw NOWE (od najnowszej), potem PODBITE
+        queue = [("🆕 nowa oferta", v) for v in new] + [("🔁 podbita oferta", v) for v in bumped]
+        if 0 < len(queue) <= MAX_SINGLE_MESSAGES:
+            for label, v in queue:
+                telegram(f"{TITLE}: {label}\n" + fmt_job(v["job"], v["sources"]))
+        elif queue:
+            for label, items in (("nowe oferty", new), ("podbite oferty", bumped)):
+                if not items:
+                    continue
+                telegram(f"{TITLE}: {len(items)} – {label}:")
+                for i in range(0, len(items), 8):
+                    part = items[i:i + 8]
+                    telegram("\n\n".join(f"{i + n + 1}. " + fmt_job(v["job"], v["sources"]) for n, v in enumerate(part)))
 
-    for k in merged:
-        seen.setdefault(k, now)
+    for k, v in merged.items():
+        rb = real_bump(v["job"])
+        rec = seen.setdefault(k, {"first": now, "bump": None})
+        rec["bump"] = rb.isoformat() if rb else (rec.get("bump") or "")
     # zapominamy oferty starsze niż 60 dni
     cutoff = (dt.datetime.now(TZ) - dt.timedelta(days=60)).isoformat()
-    state["seen"] = {k: v for k, v in seen.items() if v >= cutoff}
+    state["seen"] = {k: v for k, v in seen.items() if v["first"] >= cutoff}
 
     fails = state.get("fails", {})
     for name, s in status.items():
