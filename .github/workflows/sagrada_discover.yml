@@ -29,7 +29,18 @@ jobs:
       - name: Discover
         run: python "${{ inputs.script }}"
 
+      - name: Upload results
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-results
+          path: |
+            sagrada_debug*/
+            jobs_debug*/
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Save results
+        if: ${{ !startsWith(inputs.script, 'jobs') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
