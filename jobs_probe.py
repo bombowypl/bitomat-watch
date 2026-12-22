@@ -12,33 +12,11 @@ H = {"Accept": "application/json, text/plain, */*", "Accept-Language": "pl-PL,pl
 K = quote("project manager")
 
 TESTS = {
-    "jjit_offers": ("GET", f"https://justjoin.it/api/candidate-api/offers?city=Krak%C3%B3w&cityRadius=30&keywords={K}&keywordType=any&sortBy=published&orderBy=descending&from=0&itemsCount=100", None),
-    "jjit_offers_pm_cat": ("GET", "https://justjoin.it/api/candidate-api/offers?categories=pm&sortBy=published&orderBy=descending&from=0&itemsCount=100", None),
-    "jjit_api_v2": ("GET", "https://api.justjoin.it/v2/user-panel/offers?categories[]=pm&page=1&sortBy=published&orderBy=DESC&perPage=100&salaryCurrencies=PLN", None),
-    "rocket_offers": ("GET", f"https://rocketjobs.pl/api/candidate-api/offers?city=Krak%C3%B3w&cityRadius=30&keywords={K}&keywordType=any&sortBy=published&orderBy=descending&from=0&itemsCount=100", None),
-    "nfj_search": ("POST", "https://nofluffjobs.com/api/search/posting?pageTo=1&pageSize=100&withSalaryMatch=true&salaryCurrency=PLN&salaryPeriod=month&region=pl&language=pl-PL",
-                   {"rawSearch": "category=project-manager", "page": 1}),
-    "nfj_search2": ("POST", "https://nofluffjobs.com/api/search/posting?page=1&salaryCurrency=PLN&salaryPeriod=month&region=pl&language=pl-PL",
-                    {"criteriaSearch": {"category": ["project-manager"]}, "page": 1}),
-    "olx_offers": ("GET", f"https://www.olx.pl/api/v1/offers/?offset=0&limit=50&category_id=4&query={K}&city_id=8959&sort_by=created_at%3Adesc", None),
-    "wd_motorola": ("POST", "https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs",
-                    {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "project Krakow"}),
-    "wd_aptiv": ("POST", "https://aptiv.wd5.myworkdayjobs.com/wday/cxs/aptiv/APTIV_CAREERS/jobs",
-                 {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "project Krakow"}),
-    "wd_sabre": ("POST", "https://sabre.wd1.myworkdayjobs.com/wday/cxs/sabre/SabreJobs/jobs",
-                 {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "project Krakow"}),
-    "wd_akamai": ("POST", "https://akamai.wd1.myworkdayjobs.com/wday/cxs/akamai/akamai_careers/jobs",
-                  {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "project Krakow"}),
-    "wd_hitachi": ("POST", "https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs",
-                   {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "project Krakow"}),
-    "ericsson": ("GET", "https://jobs.ericsson.com/api/pcsx/search?domain=ericsson.com&query=project&location=Krakow&start=0", None),
-    "nokia": ("GET", "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLocation,requisitionList.otherWorkLocations&finder=findReqs;siteNumber=CX_1,keyword=project,location=Krakow,limit=50,sortBy=POSTING_DATES_DESC", None),
-    "workable_netguru": ("POST", "https://apply.workable.com/api/v3/accounts/netguru/jobs", {"query": "", "location": [], "department": [], "worktype": [], "remote": []}),
-    "greenhouse_ocado": ("GET", "https://boards-api.greenhouse.io/v1/boards/ocadogroup/jobs", None),
-    "sr_softwaremind": ("GET", "https://api.smartrecruiters.com/v1/companies/SoftwareMind/postings?limit=100", None),
-    "synerise": ("GET", "https://www.synerise.com/api/cms/job-postings?lang=en", None),
-    "accenture": ("POST", "https://www.accenture.com/api/accenture/elastic/findjobs",
-                  {"f": 1, "s": 20, "k": "project", "lang": "pl", "cs": "pl-pl", "df": "[{\"metadatafieldname\":\"location\",\"items\":[{\"term\":\"krakow\",\"selected\":true}]}]", "c": "Poland", "sf": 1, "syn": False, "isPk": False, "wordDistance": 0, "userId": ""}),
+    "jjit_match": ("GET", f"https://justjoin.it/api/candidate-api/offers?city=Krak%C3%B3w&cityRadius=30&keywords={K}&keywordType=any&sortBy=match&orderBy=descending&from=0&itemsCount=100", None),
+    "jjit_newest": ("GET", f"https://justjoin.it/api/candidate-api/offers?keywords={K}&keywordType=any&sortBy=newest&orderBy=descending&from=0&itemsCount=100&workplaceType=remote", None),
+    "jjit_pubdate": ("GET", f"https://justjoin.it/api/candidate-api/offers?keywords={K}&keywordType=any&sortBy=publishedAt&orderBy=descending&from=0&itemsCount=20", None),
+    "jjit_cat": ("GET", "https://justjoin.it/api/candidate-api/offers?categories=pm&sortBy=match&orderBy=descending&from=0&itemsCount=100", None),
+    "rocket_match": ("GET", f"https://rocketjobs.pl/api/candidate-api/offers?city=Krak%C3%B3w&cityRadius=30&keywords={K}&keywordType=any&sortBy=match&orderBy=descending&from=0&itemsCount=100", None),
 }
 
 
