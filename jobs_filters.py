@@ -10,17 +10,18 @@ def norm(s):
 
 # --- stanowiska (PM / PMO i pokrewne) ---
 ROLE = re.compile(
-    r"\bproject manag|\bprojekt ?manag|\bpm\b|\bpmo\b|project management office|portfolio (office|analyst|coordinator)|"
+    r"\bproject manag|\bprojekt ?manag|\bpmo\b|\(pm\)|project management office|portfolio (office|analyst|coordinator)|"
     r"project (coordinator|co-ordinator|officer|assistant|analyst|specialist|lead|controller|support|administrator)|"
     r"program(me)? (manager|coordinator|officer|analyst|specialist|assistant)|"
-    r"koordynator\w* (ds\.? )?projekt|kierownik\w* projekt|specjalist\w* (ds\.? )?(projekt|pmo|zarzadzania projekt)|"
+    r"koordynator\w* (ds\.? )?projekt|kierownik\w* projekt|kierownicz\w* projekt|specjalist\w* (ds\.? )?(projekt|pmo|zarzadzania projekt)|"
     r"asystent\w* (ds\.? )?(projekt|pm\b|kierownika projekt)|menedzer\w* projekt|manager\w* projekt|"
-    r"opiekun\w* projekt|analityk\w* (ds\.? )?projekt|"
-    r"scrum ?master|agile (coach|delivery|project)|product owner|\bpo\b|product manager|"
+    r"opiekun\w* projekt|analityk\w* (ds\.? )?projekt|biur\w* projekt\w* (?!archit)|"
+    r"scrum ?master|agile (coach|delivery|project)|product owner|proxy po\b|"
+    r"(junior|digital|technical|it|ai|software|saas|platform|data|mobile|web|e-?commerce|fintech|banking|payments?) product manager|"
     r"delivery (manager|lead|coordinator|specialist)|service delivery manager|"
     r"implementation (manager|consultant|specialist|project|coordinator)|wdrozeniow|wdrozen|"
     r"release (manager|coordinator)|transition (manager|lead|coordinator)|change (manager|coordinator)|"
-    r"governance (analyst|specialist|coordinator)|project ?& ?portfolio|projektow")
+    r"governance (analyst|specialist|coordinator)|project ?& ?portfolio|koordynator\w* projektow|projekt(u|ow|ami)\b.*(it|ue|unijn|wdroz)")
 
 # rzeczy, które pasują do ROLE, ale to nie to (np. budowa, "PM" w godzinach)
 NOT_ROLE = re.compile(
@@ -28,7 +29,8 @@ NOT_ROLE = re.compile(
     r"property manager|facility manager|account manager|key account|sales manager|"
     r"przedstawiciel handlow|kierownik sklepu|store manager|produkcj\w* (operator|pracownik)|"
     r"\bpm ?\d|\d ?pm\b|magazyn|kierowca|driver|kurier\b|courier\b|warehouse operative|"
-    r"marketing manager|brand manager|trade marketing|influencer")
+    r"marketing manager|brand manager|trade marketing|influencer|projektant|handlowiec|sprzedawc|"
+    r"freelance|\bb2b\b|holandii|niemczech|zbiorach|angielski online|korepetyt|nauczyciel")
 
 # --- poziom: junior / mid (odrzucamy senior/lead/head/dyrektor) ---
 TOO_SENIOR = re.compile(

@@ -342,9 +342,16 @@ def level_note(j):
     return ""
 
 
+IT_SOURCES = {"Just Join IT", "No Fluff Jobs", "Motorola Solutions", "Aptiv", "Sabre", "Akamai", "Hitachi Energy",
+              "Ericsson", "Nokia", "Ocado Technology", "Software Mind", "Netguru", "Synerise"}
+
+
 def accept(j):
     ok, why = F.matches(j["title"], j["locations"], j["workplace"], j["contract"], level="", lang_text="",
                         remote_flag=j["remote"])
+    if not ok and why == ["stanowisko"] and j["source"] in IT_SOURCES and \
+            re.search(r"\bproduct manager\b", F.norm(j["title"])) and not F.NOT_ROLE.search(F.norm(j["title"])):
+        ok = True   # zwykły "Product Manager" tylko z portali/firm IT (produkty cyfrowe)
     if not ok:
         return False
     lv = F.norm(j["level"])
