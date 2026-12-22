@@ -171,6 +171,14 @@ def probe(browser, name, url, is_board):
         save(d / "links.json", [l for l in links if re.search(r"job|ofert|praca|career|kariera|position|vacanc|requisition", l[1], re.I)][:300])
         html = page.content()
         save(d / "page.html", html[: (600000 if is_board else 150000)])
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+        if m:
+            save(d / "next_data.json", m.group(1)[:3000000])
+        if is_board:
+            # skrócone fragmenty HTML wokół linków do ofert (na wypadek braku API)
+            save(d / "offer_snippets.html", "\n----\n".join(
+                html[max(0, x.start() - 1500): x.start() + 1500]
+                for x in list(re.finditer(r'href="[^"]*(oferta|/offers?/|job-offer|/oferty-pracy/|/praca/)[^"]*"', html))[:6]))
         allu = " ".join(hosts) + " " + page.url + " " + html[:300000]
         log["ats"] = [k for k, pat in ATS.items() if re.search(pat, allu, re.I)]
         log["embedded"] = [m for m in ("__NEXT_DATA__", "__NUXT__", "__APOLLO_STATE__", "window.__INITIAL_STATE__", "__remixContext")
