@@ -1,0 +1,16 @@
+name: Telegram - numery czatów
+
+on:
+  workflow_dispatch:
+
+jobs:
+  chats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read chats and send list to Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+        run: python3 tg_chats.py
