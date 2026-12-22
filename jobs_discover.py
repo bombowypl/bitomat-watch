@@ -28,14 +28,13 @@ BOARDS = {
 
 COMPANIES = {
     # banki / finanse / centra usług
-    "hsbc": "https://www.hsbc.com/careers/find-a-job",
+    "hsbc": "https://mycareer.hsbc.com/en_GB/external/SearchJobs/?1017=%5B67228%5D&1017_format=812&listFilterMode=1",
     "ubs": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012",
     "citi": "https://jobs.citi.com/location/poland-jobs/287/798544/2",
     "statestreet": "https://careers.statestreet.com/global/en/search-results?keywords=project%20manager",
-    "bbh": "https://www.bbh.com/us/en/careers/job-search.html",
-    "santander": "https://www.santander.pl/kariera",
+    "erste_santander": "https://www.erste.pl/kariera?sr=1",
     "pkobp": "https://kariera.pkobp.pl/oferty-pracy",
-    "pekao": "https://www.pekao.com.pl/kariera.html",
+    "pekao": "https://www.pekao.com.pl/kariera.html".replace("kariera.html", "o-banku/kariera.html"),
     "mbank": "https://www.mbank.pl/kariera/",
     "ing": "https://www.ing.pl/kariera",
     "millennium": "https://www.bankmillennium.pl/o-banku/kariera",
@@ -43,7 +42,7 @@ COMPANIES = {
     "lufthansa_gbs": "https://www.lufthansagroup.careers/en/jobs?location=Krakow",
     # konsulting / outsourcing (duzi pracodawcy w Krakowie)
     "accenture": "https://www.accenture.com/pl-pl/careers/jobsearch?jk=project&jl=Krak%C3%B3w",
-    "pwc": "https://www.pwc.pl/pl/kariera/oferty-pracy.html",
+    "pwc": "https://jobs-cee.pwc.com/ce/en/search-results?keywords=project&location=Krakow",
     "ey": "https://careers.ey.com/ey/search/?q=project&locationsearch=Krakow",
     "deloitte": "https://apply.deloittece.com/en_US/careers/SearchJobs/?jobOffset=0",
     "kpmg": "https://kpmg.com/pl/pl/home/kariera.html",
@@ -54,7 +53,6 @@ COMPANIES = {
     "motorola": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
     "aptiv": "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS",
     "sabre": "https://sabre.wd1.myworkdayjobs.com/SabreJobs",
-    "akamai": "https://akamai.wd1.myworkdayjobs.com/akamai_careers",
     "cisco": "https://jobs.cisco.com/jobs/SearchJobs/krakow",
     "ibm": "https://www.ibm.com/careers/search?field_keyword_05[0]=Poland",
     "hitachi_energy": "https://www.hitachienergy.com/careers/open-jobs",
@@ -75,22 +73,17 @@ COMPANIES = {
     "dpd": "https://kariera.dpd.com.pl/",
     "ups": "https://www.jobs-ups.com/search-jobs/Poland",
     "gls": "https://gls-group.com/PL/pl/kariera/",
-    "poczta": "https://kariera.poczta-polska.pl/",
-    "raben": "https://kariera.raben-group.com/",
     # produkty cyfrowe / startupy / cyberbezpieczenstwo
     "brainly": "https://careers.brainly.com/",
     "miquido": "https://careers.miquido.com/",
     "softwaremind": "https://softwaremind.com/careers/",
     "synerise": "https://synerise.com/careers",
     "revolut": "https://www.revolut.com/careers/?city=Krakow",
-    "docplanner": "https://docplanner.tech/careers",
-    "booksy": "https://booksy.com/careers/",
-    "eset": "https://www.eset.com/pl/kariera/",
+    "docplanner": "https://www.docplanner.com/careers",
+    "akamai": "https://akamai.wd1.myworkdayjobs.com/akamai_careers",
     "grapeup": "https://grapeup.com/careers/",
     "netguru": "https://www.netguru.com/career",
     "euvic": "https://euvic.com/kariera/",
-    "securitum": "https://securitum.pl/kariera/",
-    "codete": "https://codete.com/careers",
 }
 
 ATS = {
