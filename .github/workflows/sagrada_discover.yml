@@ -29,15 +29,16 @@ jobs:
       - name: Discover
         run: python "${{ inputs.script }}"
 
-      - name: Upload results
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-results
-          path: |
-            sagrada_debug*/
-            jobs_debug*/
-          if-no-files-found: ignore
-          retention-days: 7
+      - name: Push results to debug branch
+        if: ${{ startsWith(inputs.script, 'jobs') }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b debug-results
+          find jobs_debug -name '*.png' -delete
+          git add -A jobs_debug
+          git commit -q -m "Wyniki diagnostyki"
+          git push -q -f origin debug-results
 
       - name: Save results
         if: ${{ !startsWith(inputs.script, 'jobs') }}
