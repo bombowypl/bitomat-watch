@@ -395,15 +395,18 @@ def telegram(text):
         return
     for chat in CHAT_IDS:
         for chunk in [text[i:i + 3900] for i in range(0, len(text), 3900)]:
-            try:
-                req = urllib.request.Request(
-                    f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-                    data=json.dumps({"chat_id": chat, "text": chunk, "disable_web_page_preview": True}).encode(),
-                    headers={"Content-Type": "application/json"})
-                urllib.request.urlopen(req, timeout=15).read()
-                time.sleep(0.4)
-            except Exception as e:
-                print(f"  Telegram ({chat}) błąd: {e}")
+            for attempt in range(4):
+                try:
+                    req = urllib.request.Request(
+                        f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+                        data=json.dumps({"chat_id": chat, "text": chunk, "disable_web_page_preview": True}).encode(),
+                        headers={"Content-Type": "application/json"})
+                    urllib.request.urlopen(req, timeout=20).read()
+                    time.sleep(0.5)
+                    break
+                except Exception as e:
+                    print(f"  Telegram ({chat}) błąd (próba {attempt + 1}): {e}")
+                    time.sleep(2 + attempt * 3)
 
 
 def sort_key(j):
@@ -415,6 +418,11 @@ def sort_key(j):
 
 def main():
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    resend = Path(__file__).with_name("jobs_resend.txt")
+    if resend.exists():
+        telegram(resend.read_text(encoding="utf-8"))
+        if not DRY_RUN:
+            resend.unlink()
     seen = state.get("seen", {})
     all_jobs, status = [], {}
     for name, fn in SOURCES:
