@@ -1,3 +1,0 @@
-# Dodatkowi odbiorcy alertów (numery czatów Telegram), jeden na linię.
-1521275981
-6192957403
