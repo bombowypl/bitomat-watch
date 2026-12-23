@@ -15,127 +15,493 @@
 "Workday (Motorola, Aptiv, Sabre, Akamai, Hitachi)": 0
 },
 "seen": {
-"abb|isprojectmanagerforsalesconfigurators": "2026-12-22T21:36+01:00",
-"adecco|servicedeliverymanageronsiteteams": "2026-12-22T21:36+01:00",
-"adecco|servicedeliverymanagerpolskapoudniowa": "2026-12-22T21:36+01:00",
-"ailleron|projectmanager": "2026-12-22T21:36+01:00",
-"alten|itprojectmanager": "2026-12-22T21:36+01:00",
-"alten|pmoanalyst": "2026-12-22T21:36+01:00",
-"alten|pmospecialist": "2026-12-22T21:36+01:00",
-"alten|projectportfoliofinancialpmospecialist": "2026-12-22T21:36+01:00",
-"alten|servicemanagerpmo": "2026-12-22T21:36+01:00",
-"andersen|salesforcedeliverymanager": "2026-12-22T21:36+01:00",
-"anna|projectmanagerdsscenografiitelewizyjnoeventowej": "2026-12-22T21:36+01:00",
-"answearcom|mobileappprojectmanager": "2026-12-22T21:36+01:00",
-"aon|programmanagerhumancapital": "2026-12-22T21:36+01:00",
-"aon|scrummaster": "2026-12-22T21:36+01:00",
-"aon|transformationprojectmanager": "2026-12-22T21:36+01:00",
-"aptiv|domaindeliverymanager": "2026-12-22T21:36+01:00",
-"aptiv|hardwareproductowner": "2026-12-22T21:36+01:00",
-"aptiv|technicalprojectmanager": "2026-12-22T21:36+01:00",
-"archdesk|projectmanager": "2026-12-22T21:36+01:00",
-"avsystem|embeddedengineerproductownertrack": "2026-12-22T21:36+01:00",
-"avsystem|technicaldeliverymanager": "2026-12-22T21:36+01:00",
-"axabee|itprojectmanager": "2026-12-22T21:36+01:00",
-"ayesa|inspektornadzorukoordynatorprojektowozeinzynierpvbessenergetyka": "2026-12-22T21:36+01:00",
-"belvedererecruitment|associatedeliverymanager": "2026-12-22T21:36+01:00",
-"belvedererecruitment|deliverymanager": "2026-12-22T21:36+01:00",
-"biuroprojektowkomunikacyjnychwpoznaniu|asystentkakierownikaprojektu": "2026-12-22T21:36+01:00",
-"boldare|businessanalyst": "2026-12-22T21:36+01:00",
-"capgemini|csptechnicalprojectmanager": "2026-12-22T21:36+01:00",
-"capgemini|digitalprojectmanager": "2026-12-22T21:36+01:00",
-"capgemini|marketingpmospecialist": "2026-12-22T21:36+01:00",
-"cf|itprojectmanagerdataanalytics": "2026-12-22T21:36+01:00",
-"cgi|implementationconsultant": "2026-12-22T21:36+01:00",
-"colliers|projectcoordinatordefine": "2026-12-22T21:36+01:00",
-"comarch|kierownikprojektuimplementationprojectmanager": "2026-12-22T21:36+01:00",
-"comarch|productownerbusinessproductspecialist": "2026-12-22T21:36+01:00",
-"comarch|projectmanager": "2026-12-22T21:36+01:00",
-"connectis|productowner": "2026-12-22T21:36+01:00",
-"creotechinstruments|kierownikprojektow": "2026-12-22T21:36+01:00",
-"dataconsult|konsultantwdrozeniowysystemuwms": "2026-12-22T21:36+01:00",
-"diagnostyka|projectmanager": "2026-12-22T21:36+01:00",
-"ecengineering|kierownikprojektu": "2026-12-22T21:36+01:00",
-"elprofessionalspokazograniczonaodpowiedzialnoscia|kierownikprojektu": "2026-12-22T21:36+01:00",
-"emagine|projectmanager": "2026-12-22T21:36+01:00",
-"emagine|telecomprojectcoordinatormaactivities": "2026-12-22T21:36+01:00",
-"enteo|konsultantkonsultantkadswdrozensystemowerp": "2026-12-22T21:36+01:00",
-"epamsystems|appliedaiproductmanager": "2026-12-22T21:36+01:00",
-"epamsystems|deliverymanager": "2026-12-22T21:36+01:00",
-"epamsystems|deliverymanagerdigitalcommerce": "2026-12-22T21:36+01:00",
-"epamsystems|deliverymanagerdigitalmarketing": "2026-12-22T21:36+01:00",
-"epamsystems|sapcentralfinanceprojectmanager": "2026-12-22T21:36+01:00",
-"euroclear|digitalproductownercommunicationplatforms": "2026-12-22T21:36+01:00",
-"euroclear|itagileprojectmanager": "2026-12-22T21:36+01:00",
-"eventxpl|eventmanagerprojectmanager": "2026-12-22T21:36+01:00",
-"fideltronik|rdprojectmanagerbranzaelektroniczna": "2026-12-22T21:36+01:00",
-"futuriti|juniorproductowner": "2026-12-22T21:36+01:00",
-"gft|deliverymanager": "2026-12-22T21:36+01:00",
-"gft|productowner": "2026-12-22T21:36+01:00",
-"gft|projectmanager": "2026-12-22T21:36+01:00",
-"greencell|digitalmarketinggrowthprojectmanager": "2026-12-22T21:36+01:00",
-"grupakomputronik|konsultantkonsultantkadswdrozensystemowbpmdms": "2026-12-22T21:36+01:00",
-"hays|productowner": "2026-12-22T21:36+01:00",
-"hcltech|sailpointprojectmanagerwithenglish": "2026-12-22T21:36+01:00",
-"heineken|transitioncoordinator": "2026-12-22T21:36+01:00",
-"hennigerinvestment|projectmanagerdsinfrastrukturysieciowejdrogowej": "2026-12-22T21:36+01:00",
-"hitachienergy|applicationmanagerprojectmanagement": "2026-12-22T21:36+01:00",
-"hitachienergy|businessanalysisprojectmanagementspecialist": "2026-12-22T21:36+01:00",
-"hitachienergy|eupayrolldeliverymanager": "2026-12-22T21:36+01:00",
-"hitachienergy|inbounddeliveryspecialist": "2026-12-22T21:36+01:00",
-"hitachienergy|modszykoordynatormodszakoordynatorkaprojektu": "2026-12-22T21:36+01:00",
-"hitachienergy|productowner": "2026-12-22T21:36+01:00",
-"hitachienergy|projectadministrator": "2026-12-22T21:36+01:00",
-"hitachienergy|technicalprojectmanager": "2026-12-22T21:36+01:00",
-"hqssystems|konsultantkawdrozeniowiecsystemowerp": "2026-12-22T21:36+01:00",
-"hsbcservicedelivery|avaloqdeliverymanager": "2026-12-22T21:36+01:00",
-"hsbcservicedelivery|deliverymanager": "2026-12-22T21:36+01:00",
-"infocomp|konsultantwdrozeniowiecsystemowerpeod": "2026-12-22T21:36+01:00",
-"integrissystemyit|konsultantkonsultantkadswdrozenmicrosoftdynamics365finanse": "2026-12-22T21:36+01:00",
-"integrityconsulting|asystentkakierownikaprojektu": "2026-12-22T21:36+01:00",
-"intellion|konsultantdswdrozeniwsparciacomarcherpxllogistykaiksiegowosc": "2026-12-22T21:36+01:00",
-"jobnonstop|kierownikprojektuinwestycyjnego": "2026-12-22T21:36+01:00",
-"konkretspokazograniczonaodpowiedzialnoscia|projectmanager": "2026-12-22T21:36+01:00",
-"leasingteamprofessional|projectmanager": "2026-12-22T21:36+01:00",
-"marcel|industrialproductowneranalitykbiznesowydsiso17025": "2026-12-22T21:36+01:00",
-"mercedesbenzspokazograniczonaodpowiedzialnoscia|projectmanagerpmo": "2026-12-22T21:36+01:00",
-"metrolog|kierownikprojektumicrosoftdynamics365erp": "2026-12-22T21:36+01:00",
-"mindbox|deliverymanager": "2026-12-22T21:36+01:00",
-"modivoplatform|kierownikprojektowerp": "2026-12-22T21:36+01:00",
-"modivoplatform|kierownikprojektowsapfi": "2026-12-22T21:36+01:00",
-"monikagregorczyk|salesprojectmanagerbranzaexpostoiskatargowe": "2026-12-22T21:36+01:00",
-"monikagregorczyk|technicalprojectmanagerbranzaexpo": "2026-12-22T21:36+01:00",
-"monika|kierownikprojektu": "2026-12-22T21:36+01:00",
-"natek|diagnosticprojectmanager": "2026-12-22T21:36+01:00",
-"natek|projectmanager": "2026-12-22T21:36+01:00",
-"natek|saphcmproductowner": "2026-12-22T21:36+01:00",
-"netwise|productowner": "2026-12-22T21:36+01:00",
-"nexiomanagement|kierownikprojektuitsm": "2026-12-22T21:36+01:00",
-"nolatostargard|specjalistadswdrozenifs": "2026-12-22T21:36+01:00",
-"pgeenergiaciepa|kierownikkierowniczkaprojektow": "2026-12-22T21:36+01:00",
-"propeoplespokazograniczonaodpowiedzialnoscia|asystentasystentkabiuraprojektowegodsadministracyjnych": "2026-12-22T21:36+01:00",
-"przedsiebiorstwowielobranzowemartom|specjalistaspecjalistkadswdrozen": "2026-12-22T21:36+01:00",
-"sii|businessprojectmanageramlkyc": "2026-12-22T21:36+01:00",
-"sii|deliverymanagerbankingindustry": "2026-12-22T21:36+01:00",
-"sii|itservicemanagementandgovernancespecialist": "2026-12-22T21:36+01:00",
-"sii|kierownikprojektowkierowniczkaprojektowprzemysciezki": "2026-12-22T21:36+01:00",
-"skanskaproperty|juniorprojectleader": "2026-12-22T21:36+01:00",
-"skbldr|projectmanager": "2026-12-22T21:36+01:00",
-"softwaremind|businessanalystproxyproductowner": "2026-12-22T21:36+01:00",
-"softwaremind|servicedeliverycoordinatorcrossteamcases": "2026-12-22T21:36+01:00",
-"softwaremind|softwaredeliverymanager": "2026-12-22T21:36+01:00",
-"sollersconsulting|projectmanagerforinsurancesector": "2026-12-22T21:36+01:00",
-"spoton|projectmanagercustomerexperienceoperationsafternoonshift": "2026-12-22T21:36+01:00",
-"sunrooftechnology|kierownikkierowniczkaprojektuprojectmanager": "2026-12-22T21:36+01:00",
-"synerise|customersuccessimplementationmanager": "2026-12-22T21:36+01:00",
-"synerise|juniorproductmanager": "2026-12-22T21:36+01:00",
-"synerise|productmanager": "2026-12-22T21:36+01:00",
-"tmobile|thubproductownernetworkserviceorchestration": "2026-12-22T21:36+01:00",
-"transeu|projectmanager": "2026-12-22T21:36+01:00",
-"vaillant|sapo2cprojectmanager": "2026-12-22T21:36+01:00",
-"velobank|itdeliverymanagerkaitdeliverymanager": "2026-12-22T21:36+01:00",
-"veritahr|scrummaster": "2026-12-22T21:36+01:00",
-"xtb|productmanager": "2026-12-22T21:36+01:00",
-"zooplus|productownerseoproductcontentplatforms": "2026-12-22T21:36+01:00"
+"abb|isprojectmanagerforsalesconfigurators": {
+"bump": "2026-12-21T16:00:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"adecco|servicedeliverymanageronsiteteams": {
+"bump": "2026-12-10T09:21:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"adecco|servicedeliverymanagerpolskapoudniowa": {
+"bump": "2026-12-08T15:46:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"ailleron|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"alten|itprojectmanager": {
+"bump": "2026-12-22T14:15:03.453032+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"alten|pmoanalyst": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"alten|pmospecialist": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"alten|projectportfoliofinancialpmospecialist": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"alten|servicemanagerpmo": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"andersen|salesforcedeliverymanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"anna|projectmanagerdsscenografiitelewizyjnoeventowej": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"answearcom|mobileappprojectmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"aon|programmanagerhumancapital": {
+"bump": "2026-12-22T08:40:08.047025+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"aon|scrummaster": {
+"bump": "2026-12-22T12:35:07.423872+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"aon|transformationprojectmanager": {
+"bump": "2026-12-22T08:40:08.162110+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"aptiv|domaindeliverymanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"aptiv|hardwareproductowner": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"aptiv|technicalprojectmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"archdesk|projectmanager": {
+"bump": "2026-12-20T14:05:03.787386+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"avsystem|embeddedengineerproductownertrack": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"avsystem|technicaldeliverymanager": {
+"bump": "2026-12-18T09:05:06.728296+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"axabee|itprojectmanager": {
+"bump": "2026-12-19T10:53:00.233000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"ayesa|inspektornadzorukoordynatorprojektowozeinzynierpvbessenergetyka": {
+"bump": "2026-12-18T11:42:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"belvedererecruitment|associatedeliverymanager": {
+"bump": "2026-12-22T15:06:06.150000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"belvedererecruitment|deliverymanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"biuroprojektowkomunikacyjnychwpoznaniu|asystentkakierownikaprojektu": {
+"bump": "2026-12-19T06:49:56.620000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"boldare|businessanalyst": {
+"bump": "2026-12-21T15:44:01.990000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"capgemini|csptechnicalprojectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"capgemini|digitalprojectmanager": {
+"bump": "2026-12-20T14:14:59.180000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"capgemini|marketingpmospecialist": {
+"bump": "2026-12-19T08:40:10.271126+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"cf|itprojectmanagerdataanalytics": {
+"bump": "2026-12-19T11:27:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"cgi|implementationconsultant": {
+"bump": "2026-12-19T16:10:01.014994+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"colliers|projectcoordinatordefine": {
+"bump": "2026-12-21T12:55:34.493000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"comarch|kierownikprojektuimplementationprojectmanager": {
+"bump": "2026-12-22T10:15:03.439304+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"comarch|productownerbusinessproductspecialist": {
+"bump": "2026-12-22T14:00:01.752236+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"comarch|projectmanager": {
+"bump": "2026-12-21T08:12:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"connectis|productowner": {
+"bump": "2026-12-22T15:00:03.829000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"creotechinstruments|kierownikprojektow": {
+"bump": "2026-12-21T08:46:42.190000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"dataconsult|konsultantwdrozeniowysystemuwms": {
+"bump": "2026-12-20T16:00:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"diagnostyka|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"ecengineering|kierownikprojektu": {
+"bump": "2026-12-21T11:37:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"elprofessionalspokazograniczonaodpowiedzialnoscia|kierownikprojektu": {
+"bump": "2026-12-21T12:12:46.007000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"emagine|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"emagine|telecomprojectcoordinatormaactivities": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"enteo|konsultantkonsultantkadswdrozensystemowerp": {
+"bump": "2026-12-17T18:15:22.067000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"epamsystems|appliedaiproductmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"epamsystems|deliverymanager": {
+"bump": "2026-12-21T12:49:33.040000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"epamsystems|deliverymanagerdigitalcommerce": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"epamsystems|deliverymanagerdigitalmarketing": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"epamsystems|sapcentralfinanceprojectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"euroclear|digitalproductownercommunicationplatforms": {
+"bump": "2026-12-21T10:15:05.593879+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"euroclear|itagileprojectmanager": {
+"bump": "2026-12-21T11:05:14.259314+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"eventxpl|eventmanagerprojectmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"fideltronik|rdprojectmanagerbranzaelektroniczna": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"futuriti|juniorproductowner": {
+"bump": "2026-12-14T10:34:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"gft|deliverymanager": {
+"bump": "2026-12-22T14:28:09.377000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"gft|productowner": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"gft|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"greencell|digitalmarketinggrowthprojectmanager": {
+"bump": "2026-12-22T08:29:17.753000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"grupakomputronik|konsultantkonsultantkadswdrozensystemowbpmdms": {
+"bump": "2026-12-18T08:45:46.663000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"hays|productowner": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"hcltech|sailpointprojectmanagerwithenglish": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"heineken|transitioncoordinator": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"hennigerinvestment|projectmanagerdsinfrastrukturysieciowejdrogowej": {
+"bump": "2026-12-22T16:00:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|applicationmanagerprojectmanagement": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|businessanalysisprojectmanagementspecialist": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|eupayrolldeliverymanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|inbounddeliveryspecialist": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|modszykoordynatormodszakoordynatorkaprojektu": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|productowner": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|projectadministrator": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hitachienergy|technicalprojectmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hqssystems|konsultantkawdrozeniowiecsystemowerp": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"hsbcservicedelivery|avaloqdeliverymanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"hsbcservicedelivery|deliverymanager": {
+"bump": "2026-12-22T08:31:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"infocomp|konsultantwdrozeniowiecsystemowerpeod": {
+"bump": "2026-12-21T10:00:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"integrissystemyit|konsultantkonsultantkadswdrozenmicrosoftdynamics365finanse": {
+"bump": "2026-12-20T12:53:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"integrityconsulting|asystentkakierownikaprojektu": {
+"bump": "2026-12-21T09:25:15.345675+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"intellion|konsultantdswdrozeniwsparciacomarcherpxllogistykaiksiegowosc": {
+"bump": "2026-12-11T09:05:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"jobnonstop|kierownikprojektuinwestycyjnego": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"konkretspokazograniczonaodpowiedzialnoscia|projectmanager": {
+"bump": "2026-12-21T10:20:06.916086+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"leasingteamprofessional|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"marcel|industrialproductowneranalitykbiznesowydsiso17025": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"mercedesbenzspokazograniczonaodpowiedzialnoscia|projectmanagerpmo": {
+"bump": "2026-12-20T10:41:18.590000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"metrolog|kierownikprojektumicrosoftdynamics365erp": {
+"bump": "2026-12-16T10:32:39.067000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"mindbox|deliverymanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"modivoplatform|kierownikprojektowerp": {
+"bump": "2026-12-21T19:30:06.568169+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"modivoplatform|kierownikprojektowsapfi": {
+"bump": "2026-12-22T07:10:01.631207+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"monikagregorczyk|salesprojectmanagerbranzaexpostoiskatargowe": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"monikagregorczyk|technicalprojectmanagerbranzaexpo": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"monika|kierownikprojektu": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"natek|diagnosticprojectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"natek|projectmanager": {
+"bump": "2026-12-22T14:17:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"natek|saphcmproductowner": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"netwise|productowner": {
+"bump": "2026-12-22T08:00:07.689764+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"nexiomanagement|kierownikprojektuitsm": {
+"bump": "2026-12-22T12:26:57.010000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"nolatostargard|specjalistadswdrozenifs": {
+"bump": "2026-12-18T10:16:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"pgeenergiaciepa|kierownikkierowniczkaprojektow": {
+"bump": "2026-12-22T14:47:22.743000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"propeoplespokazograniczonaodpowiedzialnoscia|asystentasystentkabiuraprojektowegodsadministracyjnych": {
+"bump": "2026-12-21T15:45:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"przedsiebiorstwowielobranzowemartom|specjalistaspecjalistkadswdrozen": {
+"bump": "2026-12-17T08:53:57.183000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"sii|businessprojectmanageramlkyc": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"sii|deliverymanagerbankingindustry": {
+"bump": "2026-12-22T15:12:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"sii|itservicemanagementandgovernancespecialist": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"sii|kierownikprojektowkierowniczkaprojektowprzemysciezki": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"skanskaproperty|juniorprojectleader": {
+"bump": "2026-12-20T09:05:47.930000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"skbldr|projectmanager": {
+"bump": "2026-12-22T08:15:09.629425+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"softwaremind|businessanalystproxyproductowner": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"softwaremind|servicedeliverycoordinatorcrossteamcases": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"softwaremind|softwaredeliverymanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"sollersconsulting|projectmanagerforinsurancesector": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"spoton|projectmanagercustomerexperienceoperationsafternoonshift": {
+"bump": "2026-12-22T10:15:03.432860+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"sunrooftechnology|kierownikkierowniczkaprojektuprojectmanager": {
+"bump": "2026-12-08T14:04:00+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"synerise|customersuccessimplementationmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"synerise|juniorproductmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"synerise|productmanager": {
+"bump": "",
+"first": "2026-12-22T21:36+01:00"
+},
+"tmobile|thubproductownernetworkserviceorchestration": {
+"bump": "2026-12-22T13:06:37.673000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"transeu|projectmanager": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"vaillant|sapo2cprojectmanager": {
+"bump": "2026-12-22T17:00:10.381266+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"velobank|itdeliverymanagerkaitdeliverymanager": {
+"bump": "2026-12-20T12:05:41.830000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"veritahr|scrummaster": {
+"bump": null,
+"first": "2026-12-22T21:36+01:00"
+},
+"xtb|productmanager": {
+"bump": "2026-12-22T13:43:33.885000+00:00",
+"first": "2026-12-22T21:36+01:00"
+},
+"zooplus|productownerseoproductcontentplatforms": {
+"bump": "2026-12-20T06:50:06.947887+00:00",
+"first": "2026-12-22T21:36+01:00"
+}
 }
 }
