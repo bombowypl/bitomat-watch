@@ -6,16 +6,16 @@
   "Tiqets": 0
  },
  "offers": {
-  "Headout|Sagrada Familia Fast-Track Guided Tour: English & Spanish Bilingual Guided Tour / English Guided Tour / French Guided Tour / Small-Group English Guided Tour / Small-Group French Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-03": {
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English & Spanish Bilingual Guided Tour / English Guided Tour / Small-Group English Guided Tour / Small-Group French Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-03": {
    "price": 65.0,
-   "times": 0
-  },
-  "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Small-Group French Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-02": {
-   "price": 82.0,
    "times": 0
   },
   "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-01": {
    "price": 99.56,
+   "times": 0
+  },
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-02": {
+   "price": 82.0,
    "times": 0
   },
   "Headout|Sagrada Familia Fast-Track Tickets: Guided Tour|2027-01-02": {
@@ -38,6 +38,10 @@
    "price": 92.0,
    "times": 1
   },
+  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014576)|2027-01-02": {
+   "price": 92.0,
+   "times": 1
+  },
   "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014577)|2027-01-02": {
    "price": 92.0,
    "times": 1
@@ -46,9 +50,13 @@
    "price": 92.0,
    "times": 2
   },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2026-12-31": {
+   "price": 92.0,
+   "times": 6
+  },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-02": {
    "price": 92.0,
-   "times": 8
+   "times": 10
   },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-03": {
    "price": 65.0,
