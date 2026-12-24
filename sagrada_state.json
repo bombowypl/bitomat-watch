@@ -30,15 +30,7 @@
    "price": 99.0,
    "times": 1
   },
-  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014575)|2026-12-31": {
-   "price": 92.0,
-   "times": 1
-  },
   "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014575)|2027-01-02": {
-   "price": 92.0,
-   "times": 1
-  },
-  "Tiqets|Sagrada Familia: Go With a Local Guided Tour (wariant 1014576)|2027-01-02": {
    "price": 92.0,
    "times": 1
   },
@@ -50,13 +42,9 @@
    "price": 92.0,
    "times": 2
   },
-  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2026-12-31": {
-   "price": 92.0,
-   "times": 6
-  },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-02": {
    "price": 92.0,
-   "times": 10
+   "times": 9
   },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-03": {
    "price": 65.0,
