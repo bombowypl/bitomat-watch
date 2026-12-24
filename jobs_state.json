@@ -55,6 +55,10 @@
 "bump": null,
 "first": "2026-12-22T21:36+01:00"
 },
+"andersen|servicedeliverymanager": {
+"bump": "",
+"first": "2026-12-24T14:45+01:00"
+},
 "anna|projectmanagerdsscenografiitelewizyjnoeventowej": {
 "bump": "",
 "first": "2026-12-22T21:36+01:00"
@@ -120,7 +124,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "biuroprojektowkomunikacyjnychwpoznaniu|asystentkakierownikaprojektu": {
-"bump": "2026-12-19T06:49:56.620000+00:00",
+"bump": "2026-12-24T06:49:56.620000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "boldare|businessanalyst": {
@@ -136,7 +140,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|marketingpmospecialist": {
-"bump": "2026-12-19T08:40:10.271126+00:00",
+"bump": "2026-12-24T08:40:02.861757+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "cf|itprojectmanagerdataanalytics": {
@@ -224,11 +228,11 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "euroclear|digitalproductownercommunicationplatforms": {
-"bump": "2026-12-21T10:15:05.593879+00:00",
+"bump": "2026-12-24T10:15:11.414605+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "euroclear|itagileprojectmanager": {
-"bump": "2026-12-21T11:05:14.259314+00:00",
+"bump": "2026-12-24T11:05:10.714667+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "eventxpl|eventmanagerprojectmanager": {
@@ -316,7 +320,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "hqssystems|konsultantkawdrozeniowiecsystemowerp": {
-"bump": "",
+"bump": "2026-12-24T07:38:39.110000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "hsbcservicedelivery|avaloqdeliverymanager": {
@@ -336,11 +340,11 @@
 "first": "2026-12-23T15:22+01:00"
 },
 "integrissystemyit|konsultantkonsultantkadswdrozenmicrosoftdynamics365finanse": {
-"bump": "2026-12-20T12:53:00+00:00",
+"bump": "2026-12-24T12:53:00+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "integrityconsulting|asystentkakierownikaprojektu": {
-"bump": "2026-12-21T09:25:15.345675+00:00",
+"bump": "2026-12-24T09:25:08.305836+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "intellion|konsultantdswdrozeniwsparciacomarcherpxllogistykaiksiegowosc": {
@@ -351,9 +355,17 @@
 "bump": "",
 "first": "2026-12-22T21:36+01:00"
 },
+"jobsolutions|agileproductowner": {
+"bump": "2026-12-24T12:00:02.719221+00:00",
+"first": "2026-12-24T14:45+01:00"
+},
 "konkretspokazograniczonaodpowiedzialnoscia|projectmanager": {
 "bump": "2026-12-21T10:20:06.916086+00:00",
 "first": "2026-12-22T21:36+01:00"
+},
+"kpmg|businessanalysttaxtechnology": {
+"bump": "2026-12-24T09:55:09.614982+00:00",
+"first": "2026-12-24T14:45+01:00"
 },
 "leasingteamprofessional|projectmanager": {
 "bump": null,
@@ -362,6 +374,10 @@
 "marcel|industrialproductowneranalitykbiznesowydsiso17025": {
 "bump": null,
 "first": "2026-12-22T21:36+01:00"
+},
+"media4u|projectmanager": {
+"bump": "2026-12-24T13:35:13.332854+00:00",
+"first": "2026-12-24T14:45+01:00"
 },
 "mercedesbenzspokazograniczonaodpowiedzialnoscia|projectmanagerpmo": {
 "bump": "2026-12-20T10:41:18.590000+00:00",
@@ -515,6 +531,10 @@
 "bump": "2026-12-22T13:06:37.673000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
+"tqlo|itprojectmanager": {
+"bump": "2026-12-24T10:15:11.373763+00:00",
+"first": "2026-12-24T14:45+01:00"
+},
 "transeu|projectmanager": {
 "bump": null,
 "first": "2026-12-22T21:36+01:00"
@@ -532,7 +552,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "xtb|productmanager": {
-"bump": "2026-12-22T13:43:33.885000+00:00",
+"bump": "2026-12-24T11:15:11.116346+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "zooplus|productownerseoproductcontentplatforms": {
