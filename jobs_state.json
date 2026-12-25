@@ -92,11 +92,11 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "archdesk|projectmanager": {
-"bump": "2026-12-20T14:05:03.787386+00:00",
+"bump": "2026-12-25T14:05:02.598617+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "avsystem|embeddedengineerproductownertrack": {
-"bump": "",
+"bump": "2026-12-25T11:52:59.180000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "avsystem|technicaldeliverymanager": {
@@ -112,11 +112,11 @@
 "first": "2026-12-23T15:22+01:00"
 },
 "ayesa|inspektornadzorukoordynatorprojektowozeinzynierpvbessenergetyka": {
-"bump": "2026-12-18T11:42:00+00:00",
+"bump": "2026-12-25T11:42:00+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "belvedererecruitment|associatedeliverymanager": {
-"bump": "2026-12-24T15:06:06.150000+00:00",
+"bump": "2026-12-25T15:06:06.150000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "belvedererecruitment|deliverymanager": {
@@ -128,7 +128,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "boldare|businessanalyst": {
-"bump": "2026-12-21T15:44:01.990000+00:00",
+"bump": "2026-12-25T15:44:01.990000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|csptechnicalprojectmanager": {
@@ -136,7 +136,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|digitalprojectmanager": {
-"bump": "2026-12-20T14:14:59.180000+00:00",
+"bump": "2026-12-25T14:14:59.180000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|marketingpmospecialist": {
@@ -168,7 +168,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "comarch|productownerbusinessproductspecialist": {
-"bump": "2026-12-22T14:00:01.752236+00:00",
+"bump": "2026-12-25T14:00:00.896344+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "comarch|projectmanager": {
@@ -220,7 +220,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "epamsystems|deliverymanager": {
-"bump": "2026-12-21T12:49:33.040000+00:00",
+"bump": "2026-12-25T12:49:33.040000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "epamsystems|deliverymanagerdigitalcommerce": {
@@ -284,7 +284,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "heineken|ppmaprojectmanager": {
-"bump": "",
+"bump": "2026-12-25T12:09:00+00:00",
 "first": "2026-12-23T21:03+01:00"
 },
 "heineken|transitioncoordinator": {
@@ -431,6 +431,10 @@
 "bump": "",
 "first": "2026-12-22T21:36+01:00"
 },
+"muehlhanwindservicespokazograniczonaodpowiedzialnoscia|projectmanageronshoreinstallation": {
+"bump": "2026-12-25T11:25:00+00:00",
+"first": "2026-12-25T18:37+01:00"
+},
 "natek|diagnosticprojectmanager": {
 "bump": null,
 "first": "2026-12-22T21:36+01:00"
@@ -464,7 +468,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "propeoplespokazograniczonaodpowiedzialnoscia|asystentasystentkabiuraprojektowegodsadministracyjnych": {
-"bump": "2026-12-23T15:45:00+00:00",
+"bump": "2026-12-25T15:45:00+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "przedsiebiorstwowielobranzowemartom|specjalistaspecjalistkadswdrozen": {
@@ -564,7 +568,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "velobank|itdeliverymanagerkaitdeliverymanager": {
-"bump": "2026-12-20T12:05:41.830000+00:00",
+"bump": "2026-12-25T12:05:41.830000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "veritahr|scrummaster": {
@@ -572,7 +576,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "xtb|productmanager": {
-"bump": "2026-12-24T14:25:02.809031+00:00",
+"bump": "2026-12-25T13:50:02.017405+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "zooplus|productownerseoproductcontentplatforms": {
