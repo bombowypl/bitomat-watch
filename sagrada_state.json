@@ -10,11 +10,7 @@
    "price": 80.96,
    "times": 0
   },
-  "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-01": {
-   "price": 85.0,
-   "times": 0
-  },
-  "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Spanish Guided Small-Group Tour / Spanish Guided Tour|2027-01-02": {
+  "Headout|Sagrada Familia Fast-Track Guided Tour: English Guided Tour / Small-Group English Guided Tour / Spanish Guided Tour|2027-01-02": {
    "price": 92.65,
    "times": 0
   },
@@ -42,17 +38,17 @@
    "price": 92.0,
    "times": 2
   },
-  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-01": {
-   "price": 85.0,
-   "times": 1
-  },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-02": {
    "price": 92.0,
    "times": 9
   },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-03": {
    "price": 80.0,
-   "times": 10
+   "times": 9
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1106452)|2026-12-31": {
+   "price": 89.0,
+   "times": 1
   },
   "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1106452)|2027-01-03": {
    "price": 100.0,
