@@ -3,7 +3,7 @@
 "fails": {
 "Ericsson": 0,
 "Just Join IT": 0,
-"Netguru": 0,
+"Netguru": 1,
 "No Fluff Jobs": 0,
 "Nokia": 0,
 "OLX Praca": 0,
@@ -127,12 +127,16 @@
 "bump": "2026-12-24T06:49:56.620000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
+"bluebinary|projectmanager": {
+"bump": "2026-12-25T23:00:14.712000+00:00",
+"first": "2026-12-26T03:23+01:00"
+},
 "boldare|businessanalyst": {
 "bump": "2026-12-25T15:44:01.990000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|csptechnicalprojectmanager": {
-"bump": null,
+"bump": "2026-12-25T23:00:24.640000+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "capgemini|digitalprojectmanager": {
