@@ -3,7 +3,7 @@
 "fails": {
 "Ericsson": 0,
 "Just Join IT": 0,
-"Netguru": 1,
+"Netguru": 0,
 "No Fluff Jobs": 0,
 "Nokia": 0,
 "OLX Praca": 0,
@@ -12,7 +12,7 @@
 "RocketJobs": 0,
 "Software Mind": 0,
 "Synerise": 0,
-"Workday (Motorola, Aptiv, Sabre, Akamai, Hitachi)": 0
+"Workday (Motorola, Aptiv, Sabre, Akamai, Hitachi)": 1
 },
 "seen": {
 "abb|isprojectmanagerforsalesconfigurators": {
