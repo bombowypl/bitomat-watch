@@ -1,0 +1,29 @@
+name: Tick
+
+# Wywoływany co 5 minut z zewnątrz (cron-job.org) -> uruchamia wszystkie monitory.
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: tick
+  cancel-in-progress: true
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Uruchom monitory
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          for wf in sagrada.yml jobs.yml bitomat.yml; do
+            # nie dokładaj kolejnego, jeśli poprzedni jeszcze czeka w kolejce
+            queued=$(gh run list -R "$REPO" -w "$wf" -s queued --json databaseId -q 'length' 2>/dev/null || echo 0)
+            if [ "${queued:-0}" -gt 0 ]; then echo "$wf: już w kolejce"; continue; fi
+            gh workflow run "$wf" -R "$REPO" --ref main && echo "$wf: uruchomiony" || echo "$wf: pominięty (wyłączony?)"
+          done
