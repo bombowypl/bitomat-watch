@@ -133,3 +133,43 @@ def matches(title, locations="", workplace="", contract="", level="", lang_text=
     if not language_ok(f"{title} {lang_text}"):
         reasons.append("jezyk")
     return not reasons, reasons
+
+
+# ===================== dopasowanie do CV (Junior PM IT / PMO, ITIL, eventy, budżety) =====================
+# branże / specjalizacje, które wymagają innego zawodowego zaplecza (budowa, energetyka, inżynieria, ERP/SAP itd.)
+OFF_PROFILE = re.compile(
+    r"budow|budownictw|kubatur|generaln\w* wykonawc|fit-?out|inwestycyjn|infrastruktur\w* (sieciow|drogow)|drogow|kolejow|"
+    r"elektroenerget|energetyk|\boze\b|fotowolt|\bpv\b|bess|onshore|offshore|wind|wiatr|instalac|"
+    r"inspektor nadzoru|inzynier|engineer|embedded|hardware|r&d|elektroniczn|produkcj|manufactur|"
+    r"\bsap\b|\berp\b|dynamics 365|salesforce|avaloq|\bifs\b|\bmes\b|\bwms\b|\bbpm\b|\bdms\b|\bgcp\b|"
+    r"konsultant|consultant|wdrozeniowiec|ds\.? wdrozen|biur\w* projektow|projektant|scenograf|ekspozycj|"
+    r"kasyn")
+# role produktowe i "delivery" na poziomie wyżej niż CV (Product Owner/Manager, Delivery/Program Manager, Scrum Master)
+OFF_ROLE = re.compile(
+    r"product owner|product manager|product ownership|proxy po\b|product specialist|"
+    r"(?<!service )delivery manager|delivery owner|delivery lead|service delivery manager|program(me)? manager|"
+    r"scrum ?master|agile coach|implementation manager|customer success|business analyst|analityk biznes")
+# wyjątki: poziom wejściowy w tych rolach jest OK
+ENTRY_OK = re.compile(r"\bjunior\b|\bjr\b|associate|mlodsz|asystent|assistant|coordinator|koordynator|trainee|intern")
+
+# bardzo dobre dopasowanie do CV
+STRONG_FIT = re.compile(
+    r"\bpmo\b|project management office|project (coordinator|co-ordinator|assistant|administrator|support|officer|specialist|analyst)|"
+    r"project management (specialist|analyst|coordinator)|koordynator\w* (ds\.? )?projekt|asystent\w* (kierownika )?projekt|"
+    r"specjalist\w* (ds\.? )?(projekt|pmo)|junior (it )?project|mlodsz\w* (koordynator|kierownik|specjalist)|"
+    r"it project manager|itsm|service delivery coordinator|transition coordinator|event|kongres|konferenc")
+
+
+OFF_COMPANY = re.compile(r"\boze\b|energ|budow|\bbau\b|skanska|budimex|strabag|mirbud|property|developer|deweloper|"
+                         r"biur\w* projekt|architekt|wind service|elektr|instal")
+
+
+def cv_fit(title, company=""):
+    """-> None (nie pasuje do CV), 'high' (bardzo dobre), 'ok' (pasuje)."""
+    t = norm(title)
+    if OFF_PROFILE.search(t) or OFF_COMPANY.search(norm(company)):
+        return None
+    pm_title = re.search(r"project manag|kierownik\w* projekt|kierownicz\w* projekt|\bpmo\b", t)
+    if OFF_ROLE.search(t) and not ENTRY_OK.search(t) and not pm_title:
+        return None
+    return "high" if STRONG_FIT.search(t) else "ok"

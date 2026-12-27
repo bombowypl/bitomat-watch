@@ -46,7 +46,9 @@ def _extra_chat_ids():
 
 CHAT_IDS = list(dict.fromkeys(CHAT_IDS + _extra_chat_ids()))
 DRY_RUN = os.environ.get("DRY_RUN", "") in ("1", "true")
-MAX_SINGLE_MESSAGES = 25          # powyżej tylu nowych ofert w jednym przebiegu -> jedno zbiorcze zestawienie
+MAX_SINGLE_MESSAGES = 25
+NEW_MAX_AGE_DAYS = 7              # "nowa" = dodana w ostatnich 7 dniach (starsze, wcześniej niewidziane -> po cichu)
+BUMP_MIN_GAP_DAYS = 7             # ta sama oferta jako "podbita" najwyżej raz na tydzień          # powyżej tylu nowych ofert w jednym przebiegu -> jedno zbiorcze zestawienie
 SITE_ALERT_AFTER = 6
 
 KEYWORDS = ["project manager", "pmo", "project coordinator", "koordynator projektów", "kierownik projektu",
@@ -366,11 +368,10 @@ IT_SOURCES = {"Just Join IT", "No Fluff Jobs", "Motorola Solutions", "Aptiv", "S
 def accept(j):
     ok, why = F.matches(j["title"], j["locations"], j["workplace"], j["contract"], level="", lang_text="",
                         remote_flag=j["remote"])
-    if not ok and why == ["stanowisko"] and j["source"] in IT_SOURCES and \
-            re.search(r"\bproduct manager\b", F.norm(j["title"])) and not F.NOT_ROLE.search(F.norm(j["title"])):
-        ok = True   # zwykły "Product Manager" tylko z portali/firm IT (produkty cyfrowe)
     if not ok:
         return False
+    if not F.cv_fit(j["title"], j["company"]):
+        return False   # nie pasuje do profilu z CV (branża / rola / poziom)
     lv = F.norm(j["level"])
     if re.search(r"senior|starszy|ekspert|expert|dyrektor|director|c-level|c_level|head|prezes|executive|lead", lv) and \
             not re.search(r"junior|mid|regular|asystent|assistant|mlodszy|praktykant|stazyst|intern|trainee|"
@@ -408,6 +409,8 @@ def fmt_date(s):
 def fmt_job(j, sources=None):
     mode = j["workplace"]
     lines = [f"📌 {j['title']}", f"🏢 {j['company'] or '—'}"]
+    if F.cv_fit(j["title"], j["company"]) == "high":
+        lines.insert(0, "⭐ bardzo pasuje do CV")
     loc = j["locations"][:120]
     lines.append(f"📍 {loc}" + (f" · {mode}" if mode else ""))
     info = [x for x in (j["contract"], j["level"][:60]) if x]
@@ -493,13 +496,24 @@ def main():
     # stan: seen[key] = {"first": kiedy zobaczona, "bump": ostatnio znana data podbicia}
     seen = {k: (v if isinstance(v, dict) else {"first": v, "bump": None}) for k, v in seen.items()}
     new, bumped = [], []
+    now_utc = dt.datetime.now(dt.timezone.utc)
     for k, v in merged.items():
-        rb = real_bump(v["job"])
+        jb = v["job"]
+        rb = real_bump(jb)
+        added = parse_ts(jb.get("published", ""))
+        recent_add = added is None or now_utc - added <= dt.timedelta(days=NEW_MAX_AGE_DAYS)
         if k not in seen:
-            new.append(v)
-        elif rb and seen[k].get("bump") is not None and v["job"]["source"] in BUMP_SOURCES:
-            prev = parse_ts(seen[k]["bump"]) if seen[k]["bump"] else None
-            if prev is None or rb - prev >= dt.timedelta(days=1):
+            if recent_add:
+                new.append(v)                       # naprawdę nowa oferta
+            elif rb and now_utc - rb <= dt.timedelta(days=1) and jb["source"] in BUMP_SOURCES:
+                bumped.append(v)                    # stara, ale świeżo podbita
+            continue
+        rec = seen[k]
+        if rb and rec.get("bump") is not None and jb["source"] in BUMP_SOURCES:
+            prev = parse_ts(rec["bump"]) if rec["bump"] else None
+            last_sent = parse_ts(rec.get("bump_sent") or "")
+            if (prev is None or rb - prev >= dt.timedelta(days=1)) and \
+                    (last_sent is None or now_utc - last_sent >= dt.timedelta(days=BUMP_MIN_GAP_DAYS)):
                 bumped.append(v)
     new.sort(key=lambda v: sort_key(v["job"]), reverse=True)
     bumped.sort(key=lambda v: real_bump(v["job"]).timestamp(), reverse=True)
@@ -531,10 +545,13 @@ def main():
                     part = items[i:i + 8]
                     telegram("\n\n".join(f"{i + n + 1}. " + fmt_job(v["job"], v["sources"]) for n, v in enumerate(part)))
 
+    bumped_keys = {key_of(v["job"]) for v in bumped}
     for k, v in merged.items():
         rb = real_bump(v["job"])
         rec = seen.setdefault(k, {"first": now, "bump": None})
         rec["bump"] = rb.isoformat() if rb else (rec.get("bump") or "")
+        if k in bumped_keys and state.get("digest_sent"):
+            rec["bump_sent"] = dt.datetime.now(dt.timezone.utc).isoformat()
     # zapominamy oferty starsze niż 60 dni
     cutoff = (dt.datetime.now(TZ) - dt.timedelta(days=60)).isoformat()
     state["seen"] = {k: v for k, v in seen.items() if v["first"] >= cutoff}
