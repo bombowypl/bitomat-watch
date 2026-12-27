@@ -21,7 +21,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}
         run: |
-          for wf in sagrada.yml jobs.yml bitomat.yml; do
+          # Sagrada: przy każdym tyknięciu (co 5 min). Praca i bitomaty: co 15 min (minuty 0-4, 15-19, 30-34, 45-49).
+          min=$(date -u +%M); min=$((10#$min))
+          wfs="sagrada.yml"
+          if [ $((min % 15)) -lt 5 ]; then wfs="$wfs jobs.yml bitomat.yml"; fi
+          for wf in $wfs; do
             # nie dokładaj kolejnego, jeśli poprzedni jeszcze czeka w kolejce
             queued=$(gh run list -R "$REPO" -w "$wf" -s queued --json databaseId -q 'length' 2>/dev/null || echo 0)
             if [ "${queued:-0}" -gt 0 ]; then echo "$wf: już w kolejce"; continue; fi
