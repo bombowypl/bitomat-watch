@@ -116,10 +116,29 @@ def guided_name(name):
         not re.search(r"audio ?guide|audiogu[ií]a|admission ticket|hosted entry", name or "", re.I)
 
 
-def make_offer(site, product, kind, date, price, url, times=None, price_from=False, note=""):
+def make_offer(site, product, kind, date, price, url, times=None, price_from=False, note="", links=None):
     return {"site": site, "product": product, "kind": kind, "date": date,
             "price": round(float(price), 2) if price is not None else None, "price_from": price_from,
-            "times": sorted(set(times or [])), "url": url, "note": note}
+            "times": sorted(set(times or [])), "url": url, "note": note, "links": links or []}
+
+
+# Tiqets: identyfikator biletu "dorosły" w produkcie -> link prosto do kasy z liczbą biletów
+TIQETS_ADULT_VARIANT = {918256: "55518"}
+
+
+def tiqets_links(url, pid, date, times):
+    """Linki z wybraną datą i godziną (oraz PEOPLE biletami, gdy znamy wariant 'dorosły')."""
+    from urllib.parse import quote
+    slug = re.search(r"/(tickets-for-[^/]+-p\d+)/?", url)
+    out = []
+    for t in sorted(times)[:3]:
+        q = f"selected_date={date}&selected_timeslot_id={quote(t)}"
+        if pid in TIQETS_ADULT_VARIANT and slug:
+            out.append((t, f"https://www.tiqets.com/en/checkout/{slug.group(1)}/booking_details/?{q}"
+                           f"&selected_variants={TIQETS_ADULT_VARIANT[pid]}%3D{PEOPLE}", True))
+        else:
+            out.append((t, f"{url.split('?')[0]}?{q}", False))
+    return out
 
 
 def wanted(o):
@@ -476,7 +495,8 @@ def site_tiqets(browser, dates):
                 except Exception as e:
                     print(f"  tiqets timeslots {pid} {d}: {e}")
                 name = title if pid == page_id else f"{title} (wariant {pid})"
-                offers.append(make_offer("Tiqets", name, kind, d, slot_price or price, url, times))
+                offers.append(make_offer("Tiqets", name, kind, d, slot_price or price, url, times,
+                                         links=tiqets_links(url, pid, d, times)))
         finally:
             p.close()
     return offers
@@ -565,6 +585,13 @@ def format_offer(i, o):
         lines.append(f"   🕐 {shown}")
     if o["note"]:
         lines.append(f"   ℹ️ {o['note']}")
+    for t, link, checkout in o.get("links") or []:
+        if checkout:
+            lines.append(f"   🛒 KASA {t} ({PEOPLE} bilety już wybrane): {link}")
+        else:
+            lines.append(f"   🛒 {t} (data i godzina wybrane, dodaj {PEOPLE} bilety): {link}")
+    if o["site"] == "Oficjalna strona":
+        lines.append(f"   👉 na stronie kliknij {fmt_date(o['date'])[:5]} i godzinę, potem {PEOPLE} os.")
     lines.append(f"   🔗 {o['url']}")
     return "\n".join(lines)
 
