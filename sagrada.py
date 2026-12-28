@@ -35,7 +35,8 @@ from zoneinfo import ZoneInfo
 # ---------------- ustawienia ----------------
 DATES = ["2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03"]
 PEOPLE = 2
-GUIDED_MAX_EUR = 100.0         # próg ceny (za osobę) dla wycieczek z przewodnikiem
+MAX_PRICE_EUR = 80.0            # powiadamiaj tylko o biletach TAŃSZYCH niż tyle (za osobę) – mamy już bilety za 83 €
+GUIDED_MAX_EUR = MAX_PRICE_EUR         # próg ceny (za osobę) dla wycieczek z przewodnikiem
 TITLE = "⛪ Sagrada Familia"
 SITE_ALERT_AFTER = 6           # po ilu nieudanych sprawdzeniach z rzędu (~30 min) dać znać o problemie ze stroną
 # --------------------------------------------
@@ -125,9 +126,9 @@ def wanted(o):
     """Czy ofertę zgłaszać: samo wejście zawsze, przewodnik tylko poniżej progu, bez wież i combo."""
     if is_tower(o["product"]) or is_combo(o["product"]):
         return False
-    if o["kind"] == "entry":
-        return True
-    return o["price"] is not None and o["price"] <= GUIDED_MAX_EUR
+    if o["price"] is None:
+        return o["kind"] == "entry"      # samo wejście bez ceny (oficjalne ~26 €) – zgłaszamy
+    return o["price"] < MAX_PRICE_EUR
 
 
 # ============================ parsery (czyste funkcje) ============================
@@ -627,7 +628,7 @@ def main():
                        [f"• {n}: ⚠️ niesprawdzane ({why})" for n, why in STATIC_UNCHECKED.items()])
         mode = os.environ.get("MODE_LABEL", "")
         msg = (f"{TITLE}: start monitoringu{(' – ' + mode) if mode else ''}\n📅 {', '.join(fmt_date(d) for d in DATES)} · {PEOPLE} os. · {os.environ.get('FREQ_LABEL', 'co ~5 min')}\n"
-               f"Powiadomię o samym wejściu w każdej cenie i o wycieczkach z przewodnikiem do {eur(GUIDED_MAX_EUR)}/os.\n\n{st}")
+               f"Powiadomię tylko o biletach tańszych niż {eur(MAX_PRICE_EUR)}/os. (wejście lub z przewodnikiem)\n\n{st}")
         if not good:
             msg += "\n\nNa razie brak takich biletów."
         if other:
