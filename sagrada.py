@@ -41,7 +41,8 @@ SITE_ALERT_AFTER = 6           # po ilu nieudanych sprawdzeniach z rzędu (~30 m
 # --------------------------------------------
 
 TZ = ZoneInfo("Europe/Madrid")
-STATE = Path(__file__).with_name("sagrada_state.json")
+STATE = Path(__file__).with_name(os.environ.get("SAGRADA_STATE") or "sagrada_state.json")
+WORKFLOW_FILE = os.environ.get("WORKFLOW_FILE") or "sagrada.yml"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -523,7 +524,11 @@ SITES = [
     ("Civitatis", site_civitatis),
     ("Headout", site_headout),
 ]
-STATIC_UNCHECKED = {"GetYourGuide": "blokada Cloudflare dla automatów – nie obchodzimy zabezpieczeń"}
+_only = [x.strip() for x in os.environ.get("ONLY_SITES", "").split(",") if x.strip()]
+_skip = [x.strip() for x in os.environ.get("SKIP_SITES", "").split(",") if x.strip()]
+SITES = [(n, f) for n, f in SITES if (not _only or n in _only) and n not in _skip]
+
+STATIC_UNCHECKED = {} if os.environ.get("ONLY_SITES") else {"GetYourGuide": "blokada Cloudflare dla automatów – nie obchodzimy zabezpieczeń"}
 
 
 # ============================ Telegram / stan ============================
@@ -573,7 +578,7 @@ def disable_workflow():
         return
     try:
         req = urllib.request.Request(
-            f"https://api.github.com/repos/{repo}/actions/workflows/sagrada.yml/disable", method="PUT",
+            f"https://api.github.com/repos/{repo}/actions/workflows/{WORKFLOW_FILE}/disable", method="PUT",
             headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
         urllib.request.urlopen(req, timeout=15).read()
         print("Workflow wyłączony.")
@@ -620,7 +625,8 @@ def main():
     if first_run:
         st = "\n".join([f"• {n}: ✅" if s == "ok" else f"• {n}: ⚠️ niesprawdzone ({s})" for n, s in status.items()] +
                        [f"• {n}: ⚠️ niesprawdzane ({why})" for n, why in STATIC_UNCHECKED.items()])
-        msg = (f"{TITLE}: start monitoringu\n📅 {', '.join(fmt_date(d) for d in DATES)} · {PEOPLE} os. · co ~5 min\n"
+        mode = os.environ.get("MODE_LABEL", "")
+        msg = (f"{TITLE}: start monitoringu{(' – ' + mode) if mode else ''}\n📅 {', '.join(fmt_date(d) for d in DATES)} · {PEOPLE} os. · {os.environ.get('FREQ_LABEL', 'co ~5 min')}\n"
                f"Powiadomię o samym wejściu w każdej cenie i o wycieczkach z przewodnikiem do {eur(GUIDED_MAX_EUR)}/os.\n\n{st}")
         if not good:
             msg += "\n\nNa razie brak takich biletów."
@@ -664,5 +670,16 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    loop_s = int(os.environ.get("LOOP_SECONDS", "0") or 0)
+    every = int(os.environ.get("LOOP_EVERY", "60") or 60)
+    end = time.time() + loop_s
+    while True:
+        t0 = time.time()
+        try:
+            main()
+        except Exception:
+            traceback.print_exc()
+        if time.time() + every > end or not active_dates():
+            break
+        time.sleep(max(1, every - (time.time() - t0)))
     sys.exit(0)

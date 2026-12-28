@@ -1,0 +1,63 @@
+name: Sagrada - oficjalna strona (co minutę)
+
+# Sprawdza TYLKO oficjalną stronę co ~60 s przez ~9 minut; Tick od razu ustawia w kolejce kolejną rundę.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sagrada-fast
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache Playwright browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-v1
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Check official site every minute
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ONLY_SITES: "Oficjalna strona"
+          SAGRADA_STATE: sagrada_fast_state.json
+          WORKFLOW_FILE: sagrada_fast.yml
+          MODE_LABEL: "oficjalna strona"
+          FREQ_LABEL: "co ~1 min"
+          LOOP_SECONDS: "540"
+          LOOP_EVERY: "60"
+        run: python sagrada.py
+
+      - name: Save state
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain sagrada_fast_state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sagrada_fast_state.json
+            git commit -m "Sagrada (oficjalna): aktualizacja stanu"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -q && git push -q && break
+              sleep 5
+            done
+          fi

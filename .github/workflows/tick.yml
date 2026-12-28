@@ -23,7 +23,7 @@ jobs:
         run: |
           # Sagrada: przy każdym tyknięciu (co 5 min). Praca i bitomaty: co 15 min (minuty 0-4, 15-19, 30-34, 45-49).
           min=$(date -u +%M); min=$((10#$min))
-          wfs="sagrada.yml"
+          wfs="sagrada_fast.yml sagrada.yml"
           if [ $((min % 15)) -lt 5 ]; then wfs="$wfs jobs.yml bitomat.yml"; fi
           for wf in $wfs; do
             # nie dokładaj kolejnego, jeśli poprzedni jeszcze czeka w kolejce

@@ -48,6 +48,7 @@ jobs:
           TELEGRAM_CHAT_IDS: ${{ secrets.TELEGRAM_CHAT_IDS }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          SKIP_SITES: "Oficjalna strona"   # oficjalną stronę sprawdza sagrada_fast.yml co minutę
           TEST_DATES: ${{ inputs.test_dates }}
         run: python sagrada.py
 
