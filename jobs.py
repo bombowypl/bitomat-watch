@@ -173,7 +173,8 @@ def src_nofluff():
             loc = p.get("location") or {}
             cities = [pl.get("city", "") for pl in loc.get("places", []) if pl.get("city")]
             sal = p.get("salary") or {}
-            contract = "umowa o pracę" if sal.get("type") == "permanent" else ""
+            # NFJ w wynikach wyszukiwania podaje jeden typ umowy przy widełkach; "b2b" = brak potwierdzonej UoP -> odrzucamy
+            contract = {"permanent": "umowa o pracę", "b2b": "B2B", "zlecenie": "zlecenie", "mandate": "zlecenie"}.get(sal.get("type"), "")
             salary = ""
             if sal.get("from"):
                 salary = f"{int(sal['from']):,}–{int(sal.get('to') or sal['from']):,} {sal.get('currency', 'PLN')} ({sal.get('type')})".replace(",", " ")
@@ -410,7 +411,7 @@ def fmt_job(j, sources=None):
     mode = j["workplace"]
     lines = [f"📌 {j['title']}", f"🏢 {j['company'] or '—'}"]
     if F.cv_fit(j["title"], j["company"]) == "high":
-        lines.insert(0, "⭐ bardzo pasuje do CV")
+        lines.insert(0, "⭐ stanowisko bardzo pasuje do CV")
     loc = j["locations"][:120]
     lines.append(f"📍 {loc}" + (f" · {mode}" if mode else ""))
     info = [x for x in (j["contract"], j["level"][:60]) if x]
