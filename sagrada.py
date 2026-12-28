@@ -344,6 +344,15 @@ def _official_times(p, url, d):
             if nxt.count():
                 nxt.last.click(timeout=5000)
                 p.page.wait_for_timeout(1500)
+    # dzień zablokowany w kalendarzu strony (np. przed chwilą wykupiony) -> traktujemy jako brak biletów
+    try:
+        td_disabled = cell.first.evaluate("e => { const td = e.closest('td'); return !!(td && td.getAttribute('aria-disabled') === 'true') "
+                                          "|| e.hasAttribute('disabled') || e.getAttribute('aria-disabled') === 'true'; }")
+    except Exception:
+        td_disabled = False
+    if td_disabled or not cell.first.is_enabled():
+        print(f"  oficjalny {d}: w kalendarzu strony dzień jest zablokowany – pomijam")
+        return [], []
     since = len(p.responses)
     cell.first.click(timeout=10000)
     _, body = p.wait_for(r"/events/available\?", since, timeout=25)
@@ -383,16 +392,17 @@ def _official_product(browser, dates, pid, name, kind, slug, fallback_price):
             print(f"  oficjalny {pid} {d}: {st}")
             if st != "availability":
                 continue
-            try:
-                times, raw = _official_times(p, url, d)
-            except Exception as e:
-                print(f"  oficjalny {pid} {d}: nie udało się odczytać godzin: {e}")
-                offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
-                                         note="dzień oznaczony jako dostępny – sprawdź godziny na stronie"))
-                continue
+            times, raw = None, None
+            for attempt in (1, 2):
+                try:
+                    times, raw = _official_times(p, url, d)
+                    if times is not None:
+                        break
+                except Exception as e:
+                    print(f"  oficjalny {pid} {d}: próba {attempt} – nie udało się odczytać godzin: {str(e)[:200]}")
             if times is None:
-                offers.append(make_offer("Oficjalna strona", name, kind, d, price, url,
-                                         note="dzień oznaczony jako dostępny – sprawdź godziny na stronie"))
+                # bez potwierdzenia wolnych miejsc dla PEOPLE osób nie wysyłamy (unikamy fałszywych alarmów)
+                print(f"  oficjalny {pid} {d}: dzień 'dostępny', ale godzin nie potwierdzono – bez powiadomienia")
             elif times:
                 offers.append(make_offer("Oficjalna strona", name, kind, d, price, url, times))
             else:
