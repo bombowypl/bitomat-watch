@@ -8,7 +8,7 @@
 "Nokia": 0,
 "OLX Praca": 0,
 "Ocado": 0,
-"Pracuj.pl": 0,
+"Pracuj.pl": 1,
 "RocketJobs": 0,
 "Software Mind": 0,
 "Synerise": 0,
@@ -259,7 +259,8 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "euroclear|itagileprojectmanager": {
-"bump": "2026-12-27T11:05:03.332278+00:00",
+"bump": "2026-12-30T11:05:05.516503+00:00",
+"bump_sent": "2026-12-30T11:19:18.271155+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "eventxpl|eventmanagerprojectmanager": {
@@ -494,7 +495,7 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "nexiomanagement|kierownikprojektuitsm": {
-"bump": "2026-12-27T12:26:57.010000+00:00",
+"bump": "2026-12-27T14:15:03.594843+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "nolatostargard|specjalistadswdrozenifs": {
