@@ -13,6 +13,14 @@
   "Headout|Sagrada Familia Fast-Track Tickets: Guided Tour|2027-01-03": {
    "price": 55.0,
    "times": 0
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-02": {
+   "price": 55.0,
+   "times": 12
+  },
+  "Tiqets|Sagrada Familia: Skip The Line Ticket + Guided Tour (wariant 1105971)|2027-01-03": {
+   "price": 55.0,
+   "times": 7
   }
  },
  "started": "2026-12-21T17:54+01:00"
