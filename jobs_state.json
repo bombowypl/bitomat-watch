@@ -8,7 +8,7 @@
 "Nokia": 0,
 "OLX Praca": 0,
 "Ocado": 0,
-"Pracuj.pl": 0,
+"Pracuj.pl": 1,
 "RocketJobs": 0,
 "Software Mind": 0,
 "Synerise": 0,
@@ -503,7 +503,8 @@
 "first": "2026-12-22T21:36+01:00"
 },
 "nexiomanagement|kierownikprojektuitsm": {
-"bump": "2026-12-27T12:26:57.010000+00:00",
+"bump": "2027-01-01T14:15:10.586806+00:00",
+"bump_sent": "2027-01-01T22:48:03.627074+00:00",
 "first": "2026-12-22T21:36+01:00"
 },
 "nolatostargard|specjalistadswdrozenifs": {
